@@ -1,171 +1,383 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>AMB Legal — Brand Assets</title>
-<meta name="description" content="Logos, colours, typefaces and print templates for AMB Legal, in one place.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AMB Legal brand assets</title>
+<meta name="description" content="Logos, colours, typefaces and stationery for AMB Legal, in one place.">
 <meta name="robots" content="noindex, nofollow">
-<link rel="icon" type="image/png" href="/favicon.png"><link rel="preload" href="assets/fonts/montserrat.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="assets/fonts/lora.woff2" as="font" type="font/woff2" crossorigin>
-<meta property="og:type" content="website"><meta property="og:title" content="AMB Legal — Brand Assets"><meta property="og:description" content="Logos, colours, typefaces and print templates for AMB Legal, in one place."><meta property="og:image" content="https://amb-brand-assets.vercel.app/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:url" content="https://amb-brand-assets.vercel.app/"><meta name="twitter:card" content="summary_large_image">
+<meta property="og:type" content="website">
+<meta property="og:title" content="AMB Legal — Brand Assets">
+<meta property="og:description" content="Logos, colours, typefaces and print templates for AMB Legal, in one place.">
+<meta property="og:image" content="https://amb-brand-assets.vercel.app/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://amb-brand-assets.vercel.app/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="preload" href="assets/fonts/montserrat.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-@font-face{font-family:Montserrat;font-weight:100 900;font-display:swap;src:url(assets/fonts/montserrat.woff2) format('woff2')}@font-face{font-family:Lora;font-weight:400 700;font-display:swap;src:url(assets/fonts/lora.woff2) format('woff2')}
-:root{--navy:#0D1428;--copper:#A65437;--off:#F9FAFB;--cloud:#E6EAF0;--ash:#6E6E6E;
---bg:#F9FAFB;--ink:#0D1428;--muted:#6E6E6E;--panel:#FFFFFF;--line:#D5DBE5;--acc:#A65437;
---sans:Montserrat,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;--serif:Lora,Georgia,"Times New Roman",serif;
-box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0D1428;--ink:#F9FAFB;--muted:#97A0B4;--panel:#121A33;--line:#26304D;--acc:#D7815F}}
-:root[data-theme="dark"]{--bg:#0D1428;--ink:#F9FAFB;--muted:#97A0B4;--panel:#121A33;--line:#26304D;--acc:#D7815F}
-html{scroll-padding-top:env(safe-area-inset-top,0px)}
-*,*::before,*::after{box-sizing:border-box}
-html,body{margin:0}
-body{background:var(--bg);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased;min-height:100%}
+@font-face{font-family:Montserrat;font-weight:100 900;font-display:swap;src:url(assets/fonts/montserrat.woff2) format('woff2')}
+@font-face{font-family:Lora;font-weight:400 700;font-display:swap;src:url(assets/fonts/lora.woff2) format('woff2')}
+:root{color-scheme:light dark;--navy:#0D1428;--copper:#A65437;--off:#F9FAFB;--cloud:#E6EAF0;
+--bg:light-dark(#fff,#0D1428);--ink:light-dark(#0D1428,#F9FAFB);--soft:light-dark(#5d6270,#aab2c4);--field:light-dark(#E6EAF0,#18213c);--line:light-dark(#c3cad6,#3a4565);
+--pad:clamp(20px,4vw,56px);--bar:76px;--sans:Montserrat,Arial,sans-serif;--serif:Lora,Georgia,serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.55 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:clip}
+h1,h2,h3,p,figure,fieldset{margin:0;padding:0;border:0}
+h2{font-weight:500;font-size:clamp(2rem,3.4vw,3.1rem);line-height:1.08;letter-spacing:-.025em}
+h3{font-weight:600;font-size:1.35rem;letter-spacing:-.01em}
+.text{font-family:var(--serif);font-size:1.06rem;line-height:1.6;color:var(--soft);max-width:56ch}
+a{color:inherit;text-underline-offset:.2em}
 button{font:inherit;color:inherit;cursor:pointer}
-:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
-.lw{display:none}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .lc{display:none}:root:not([data-theme="light"]) .lw{display:block}}
-:root[data-theme="dark"] .lc{display:none}:root[data-theme="dark"] .lw{display:block}
-.side{padding:clamp(20px,3vw,40px)}
-.brand{display:flex;align-items:center;justify-content:space-between;gap:16px}
-.brand img{height:34px;width:auto}
-.brand small{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
-.intro{font-family:var(--serif);font-size:1.02rem;line-height:1.6;color:var(--muted);max-width:34ch;margin:clamp(24px,5vh,56px) 0 clamp(20px,4vh,40px)}
-ul.menu{list-style:none;margin:0;padding:0}
-.item{border-bottom:1px solid var(--line)}
-.hd{all:unset;box-sizing:border-box;display:flex;align-items:baseline;gap:14px;width:100%;cursor:pointer;padding:.12em 0;color:var(--muted);transition:color .2s;animation:rise .6s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(var(--n,0)*60ms)}
-.hd:hover,.item.on .hd{color:var(--ink)}
-.hd:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
-.num{font-size:.72rem;letter-spacing:.1em;min-width:2ch;color:var(--acc)}
-.tt{font-weight:300;font-size:clamp(1.7rem,3.3vw,3.1rem);line-height:1.2;letter-spacing:-.01em}
-.chev{margin-left:auto;display:none;align-self:center;transition:transform .25s}
-.all{margin-top:clamp(20px,4vh,36px);display:flex;align-items:center;gap:16px;flex-wrap:wrap}
-.contact{flex-basis:100%;margin:0;font-size:.78rem;line-height:1.5;color:var(--muted)}.contact a{color:var(--ink)}
-.note.fb{margin:0 0 16px}
-.all span{font-size:.78rem;color:var(--muted)}
-.btn{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:transparent;color:var(--ink);padding:9px 14px;border-radius:999px;font-size:.78rem;font-weight:500;letter-spacing:.04em;text-decoration:none;min-height:40px;transition:background .2s,border-color .2s,color .2s}
-.btn:hover{border-color:var(--ink)}
-.btn.pri{background:var(--copper);border-color:var(--copper);color:#fff}.btn.pri .lbl{color:#fff}
-.btn.pri:hover{background:#8f4630;border-color:#8f4630}
-.panel h2{font-weight:300;font-size:clamp(1.6rem,2.6vw,2.4rem);margin:0 0 10px;letter-spacing:-.01em}
-.lead{font-family:var(--serif);color:var(--muted);line-height:1.6;margin:0 0 26px;max-width:52ch}
-.tiles{display:grid;gap:18px}
-.tile{margin:0;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--panel)}
-.stage{aspect-ratio:16/8;display:grid;place-items:center;padding:6%}
-.stage img{max-width:min(72%,420px);max-height:100%;width:auto;height:auto}
-figcaption{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;padding:10px 12px 10px 16px;font-size:.8rem;font-weight:500}
-.acts{display:flex;gap:8px}.acts.row{margin-top:18px}
-.swatches{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
-.bento{display:grid;gap:12px;grid-template-columns:repeat(2,1fr)}
-.bx{position:relative;border-radius:14px;padding:16px;display:flex;flex-direction:column;justify-content:space-between;gap:24px;border:1px solid var(--line);min-height:150px}
-.bx.off,.bx.cloud{min-height:170px}
-.info{display:flex;flex-direction:column;gap:2px;font-size:.78rem}.info b{font-size:clamp(1.05rem,1.5vw,1.4rem);font-weight:400;letter-spacing:-.01em;margin-bottom:8px}.bx.navy .info b,.bx.copper .info b{font-size:clamp(1.6rem,2.8vw,2.6rem);font-weight:300}.info span{letter-spacing:.06em;font-variant-numeric:tabular-nums}
-.cp{display:inline-flex;align-items:center;gap:7px;align-self:flex-start;background:rgba(127,127,127,.16);border:1px solid color-mix(in srgb,currentColor 40%,transparent);color:inherit;border-radius:999px;padding:8px 13px;font-size:.74rem;font-weight:500;min-height:38px;transition:background .2s}
-.cp:hover{background:rgba(127,127,127,.32)}
-.mimg{display:block;border-radius:10px;max-width:100%;height:auto}
-.mock{display:grid;gap:20px}
-.note{font-family:var(--serif);font-size:.92rem;line-height:1.6;color:var(--muted);margin:16px 0 0}
-.acts.col{flex-direction:column;align-items:flex-start;margin-top:18px}
-.sw{all:unset;box-sizing:border-box;cursor:pointer;display:flex;flex-direction:column;justify-content:flex-end;gap:2px;min-height:150px;padding:16px;border-radius:10px;border:1px solid var(--line);font-size:.78rem}
-.sw b{font-weight:600;font-size:1rem;margin-bottom:6px}
-.sw:first-child{grid-column:1/-1;min-height:190px}
-.sw:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
-.spec{border-top:1px solid var(--line);padding:22px 0}
-.spec small{color:var(--muted);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase}
-.spec h3{font-weight:400;font-size:clamp(2.2rem,5vw,3.6rem);margin:6px 0 10px;line-height:1.1}
-.glyphs{line-height:1.7;color:var(--muted);margin:0 0 16px;font-size:1rem}
-.doc{margin:0;padding:18px;border:1px solid var(--line);border-radius:10px;background:var(--cloud);display:grid;place-items:center}
-.paper{width:min(100%,360px);height:auto;box-shadow:0 8px 30px rgba(13,20,40,.18)}
-.card{width:100%;height:auto;border-radius:6px}
-.toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translate(-50%,20px);background:var(--navy);color:#fff;padding:11px 18px;border-radius:999px;font-size:.82rem;opacity:0;pointer-events:none;transition:opacity .2s,transform .2s;z-index:20;max-width:90vw;text-align:center}
-.toast.show{opacity:1;transform:translate(-50%,0)}
-@media (min-width:900px){
-html,body{height:100%;overflow:hidden}
-.side{padding-inline:48px 32px;width:42vw;height:100%;display:flex;flex-direction:column;overflow:auto}
-ul.menu{margin-top:auto}
-.panel{position:fixed;top:0;right:0;bottom:0;width:58vw;overflow:auto;background:var(--panel);border-left:1px solid var(--line);padding:calc(clamp(28px,5vw,64px) + env(safe-area-inset-top,0px)) 48px 64px clamp(28px,5vw,72px);visibility:hidden;opacity:0;transform:translateY(10px);transition:opacity .25s,transform .25s,visibility 0s .25s}
-.item.on .panel{visibility:visible;opacity:1;transform:none;transition:opacity .25s,transform .25s}
-.tiles{grid-template-columns:1fr}
-.bento{grid-template-columns:repeat(4,1fr);grid-template-rows:repeat(4,1fr);flex:1;min-height:460px;gap:10px}
-.bx{min-height:0}
-.bx.navy{grid-column:1/3;grid-row:1/4}.bx.cloud{grid-column:1/3;grid-row:4/5;flex-direction:row;align-items:flex-end;justify-content:space-between}.bx.cloud .cp{align-self:flex-end;order:2}.bx.copper{grid-column:3/5;grid-row:1/3}.bx.off{grid-column:3/4;grid-row:3/5}.bx.ash{grid-column:4/5;grid-row:3/5}
-.inner{display:flex;flex-direction:column;min-height:100%}
-.mock{grid-template-columns:auto 1fr;gap:40px;align-items:start}
-.mimg.tall{width:clamp(220px,26vw,380px)}
-.mimg.wide{height:calc(100vh - 420px);min-height:300px;object-fit:cover}
-}
-@media (max-width:899px){
-.bx.navy,.bx.copper,.bx.ash{grid-column:1/-1}
-.side{padding-bottom:96px}
-.tt{font-size:1.7rem}
-.chev{display:block}.item.on .chev{transform:rotate(180deg)}
-.panel{display:grid;grid-template-rows:0fr;transition:grid-template-rows .3s}
-.item.on .panel{grid-template-rows:1fr}
-.panel>.inner{overflow:hidden;min-height:0}
-.item.on .panel>.inner{padding:8px 0 24px}
-.panel h2{display:none}
-.hd{padding:.45em 0}
-}
-@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
-@keyframes settle{from{opacity:0;transform:scale(.97)}to{opacity:1;transform:none}}
-@keyframes pop{0%{transform:scale(.5)}60%{transform:scale(1.3)}100%{transform:scale(1)}}
-@keyframes pulse{50%{opacity:.5}}
-.item{position:relative}
-.item::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:1px;background:var(--acc);transform:scaleX(0);transform-origin:left;transition:transform .45s cubic-bezier(.2,.7,.2,1)}
-.item.on::after{transform:scaleX(1)}
-.item.on .inner>*{animation:rise .5s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(var(--i,0)*45ms)}
-.inner>:nth-child(2){--i:1}.inner>:nth-child(3){--i:2}.inner>:nth-child(4){--i:3}.inner>:nth-child(5){--i:4}
-.item.on .bx{animation:settle .5s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(var(--k,0)*70ms + 150ms)}
-.bx.navy{--k:0}.bx.copper{--k:1}.bx.cloud{--k:2}.bx.off{--k:3}.bx.ash{--k:4}
-.fade{opacity:0;transition:opacity .5s}.fade.in{opacity:1}
-.cp .tick{display:none}.cp.ok .ico{display:none}.cp.ok .tick{display:block;animation:pop .4s}
-.btn .ar{flex:none;transition:transform .2s}.btn:hover .ar{transform:translateY(2px)}.btn:disabled{cursor:progress}.btn.busy{animation:pulse 1s infinite}
-@media (hover:hover){.tile{transition:transform .25s,box-shadow .25s}.tile:hover{transform:translateY(-2px);box-shadow:0 10px 28px rgba(13,20,40,.12)}}
-@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+:focus-visible{outline:3px solid var(--copper);outline-offset:3px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 20px;border:1.5px solid var(--ink);border-radius:4px;background:none;color:var(--ink);font-weight:600;font-size:.94rem;text-decoration:none;white-space:nowrap;transition:background .15s,color .15s}
+.btn:hover{background:var(--ink);color:var(--bg)}
+.btn.main{background:var(--copper);border-color:var(--copper);color:#fff}.btn.main:hover{background:#8b442b;border-color:#8b442b}
+.btn[disabled]{opacity:.65;cursor:progress}
+.row{display:flex;flex-wrap:wrap;gap:10px}
+.screen{display:flex;flex-direction:column;min-height:100vh;min-height:100svh}
+.under{padding-top:var(--bar)}
+@media(max-width:760px){:root{--bar:66px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
-<main class="side">
-<header class="brand"><span><img class="lc" src="files/primary-logo/AMB_Logo_Primary_Color.svg" alt="AMB Legal"><img class="lw" src="files/primary-logo/AMB_Logo_Primary_White.svg" alt="AMB Legal"></span><small>Brand assets</small></header>
-<p class="intro">Everything you need to use the AMB Legal brand correctly: logos, colours, typefaces and print templates, in one place.</p>
-<ul class="menu"><li class="item" data-id="primary-logo" style="--n:0"><button class="hd" id="h-primary-logo" aria-expanded="false" aria-controls="p-primary-logo"><span class="num">01</span><span class="tt">Primary logo</span><svg class="chev" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 6l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button><div class="panel" id="p-primary-logo" role="region" aria-labelledby="h-primary-logo"><div class="inner"><h2>Primary logo</h2><p class="lead">The full AMB Legal lockup with its descriptor line. Use the version that sits best on the background in front of you.</p><div class="tiles"><figure class="tile"><div class="stage" style="background:#F9FAFB"><img class="fade" data-src="files/primary-logo/AMB_Logo_Primary_Color.svg" alt="AMB Legal Logo Primary, color version"></div><figcaption><span>Color</span><span class="acts"><button class="btn" data-dl="primary-logo-color-svg"><span class="lbl">Download SVG</span><svg class="ar" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M8 2v9M4 7l4 4 4-4M3 14h10"/></svg></button><button class="btn" data-dl="primary-logo-color-png"><span class="lbl">Download PNG</span><svg class="ar" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M8 2v9M4 7l4 4 4-4M3 14h10"/></svg></button></span></figcaption></figure><figure class="tile"><div class="stage" style="background:#0D1428"><img class="fade" data-src="files/primary-logo/AMB_Logo_Primary_White.svg" alt="AMB Legal Logo Primary, white version"></div><figcaption><span>White</span><span class="acts"><button class="btn" data-dl="primary-logo-white-svg"><span class="lbl">Download SVG</span><svg class="ar" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M8 2v9M4 7l4 4 4-4M3 14h10"/></svg></button><button class="btn" data-dl="primary-logo-white-png"><span class="lbl">Download PNG</span><svg class="ar" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M8 2v9M4 7l4 4 4-4M3 14h10"/></svg></button></span></figcaption></figure><figure class="tile"><div class="stage" style="background:#E6EAF0"><img class="fade" data-src="files/primary-logo/AMB_Logo_Primary_Black.svg" alt="AMB Legal Logo Primary, black version"></div><figcaption><span>Black</span><span class="acts"><button class="btn" data-dl="primary-logo-black-svg"><span class="lbl">Download SVG</span><svg class="ar" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M8 2v9M4 7l4 4 4-4M3 14h10"/></svg></button><button class="btn" data-dl="primary-logo-black-png"><span class="lbl">Download PNG</span><svg class="ar" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M8 2v9M4 7l4 4 4-4M3 14h10"/></svg></button></span></figcaption></figure></div></div></div></li><li class="item" data-id="monogram" style="--n:1"><button class="hd" id="h-monogram" aria-expanded="false" aria-controls="p-monogram"><span class="num">02</span><span class="tt">Monogram</span><svg class="chev" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 6l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button><div class="panel" id="p-monogram" role="region" aria-labelledby="h-monogram"><div class="inner"><h2>Monogram</h2><p class="lead">The secondary lockup, for places where the full mark is too tall or too detailed.</p><div class="tiles"><figure class="tile"><div class="stage" style="background:#F9FAFB"><img class="fade" data-src="files/monogram/AMB_Logo_Monogram_Color.svg" alt="AMB Legal Logo Monogram, color version"></div><figcaption><span>Color</span><span class="acts"><button class="btn" data-dl="monogram-color-svg"><span class="lbl">Download SVG</span><svg class="ar" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M8 2v9M4 7l4 4 4-4M3 14h10"/></svg></button><button class="btn" data-dl="monogram-color-png"><span class="lbl">Download PNG</span><svg class="ar" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M8 2v9M4 7l4 4 4-4M3 14h10"/></svg></button></span></figcaption></figure><figure class="tile"><div class="stage" style="background:#0D1428"><img class="fade" data-src="files/monogram/AMB_Logo_Monogram_White.svg" alt="AMB Legal Logo Monogram, white version"></div><figcaption><span>White</span><span class="acts"><button class="btn" data-dl="monogram-white-svg"><span class="lbl">Download SVG</span><svg class="ar" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M8 2v9M4 7l4 4 4-4M3 14h10"/></svg></button><button class="btn" data-dl="monogram-white-png"><span class="lbl">Download PNG</span><svg class="ar" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M8 2v9M4 7l4 4 4-4M3 14h10"/></svg></button></span></figcaption></figure><figure class="tile"><div class="stage" style="background:#E6EAF0"><img class="fade" data-src="files/monogram/AMB_Logo_Monogram_Black.svg" alt="AMB Legal Logo Monogram, black version"></div><figcaption><span>Black</span><span class="acts"><button class="btn" data-dl="monogram-black-svg"><span class="lbl">Download SVG</span><svg class="ar" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M8 2v9M4 7l4 4 4-4M3 14h10"/></svg></button><button class="btn" data-dl="monogram-black-png"><span class="lbl">Download PNG</span><svg class="ar" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M8 2v9M4 7l4 4 4-4M3 14h10"/></svg></button></span></figcaption></figure></div></div></div></li><li class="item" data-id="icon-mark" style="--n:2"><button class="hd" id="h-icon-mark" aria-expanded="false" aria-controls="p-icon-mark"><span class="num">03</span><span class="tt">Icon mark</span><svg class="chev" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 6l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button><div class="panel" id="p-icon-mark" role="region" aria-labelledby="h-icon-mark"><div class="inner"><h2>Icon mark</h2><p class="lead">The AMB symbol on its own, for small spaces such as profile images and stamps.</p><div class="tiles"><figure class="tile"><div class="stage" style="background:#F9FAFB"><img class="fade" data-src="files/icon-mark/AMB_Icon_Color.svg" alt="AMB Legal Icon, color version"></div><figcaption><span>Color</span><span class="acts"><button class="btn" data-dl="icon-mark-color-svg"><span class="lbl">Download SVG</span><svg class="ar" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M8 2v9M4 7l4 4 4-4M3 14h10"/></svg></button><button class="btn" data-dl="icon-mark-color-png"><span class="lbl">Download PNG</span><svg class="ar" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M8 2v9M4 7l4 4 4-4M3 14h10"/></svg></button></span></figcaption></figure><figure class="tile"><div class="stage" style="background:#0D1428"><img class="fade" data-src="files/icon-mark/AMB_Icon_White.svg" alt="AMB Legal Icon, white version"></div><figcaption><span>White</span><span class="acts"><button class="btn" data-dl="icon-mark-white-svg"><span class="lbl">Download SVG</span><svg class="ar" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M8 2v9M4 7l4 4 4-4M3 14h10"/></svg></button><button class="btn" data-dl="icon-mark-white-png"><span class="lbl">Download PNG</span><svg class="ar" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M8 2v9M4 7l4 4 4-4M3 14h10"/></svg></button></span></figcaption></figure><figure class="tile"><div class="stage" style="background:#E6EAF0"><img class="fade" data-src="files/icon-mark/AMB_Icon_Black.svg" alt="AMB Legal Icon, black version"></div><figcaption><span>Black</span><span class="acts"><button class="btn" data-dl="icon-mark-black-svg"><span class="lbl">Download SVG</span><svg class="ar" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M8 2v9M4 7l4 4 4-4M3 14h10"/></svg></button><button class="btn" data-dl="icon-mark-black-png"><span class="lbl">Download PNG</span><svg class="ar" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M8 2v9M4 7l4 4 4-4M3 14h10"/></svg></button></span></figcaption></figure></div></div></div></li><li class="item" data-id="colors" style="--n:3"><button class="hd" id="h-colors" aria-expanded="false" aria-controls="p-colors"><span class="num">04</span><span class="tt">Colors</span><svg class="chev" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 6l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button><div class="panel" id="p-colors" role="region" aria-labelledby="h-colors"><div class="inner"><h2>Colors</h2><p class="lead">Five colours carry the brand. Use the copy button on any tile to copy its HEX code.</p><div class="bento"><div class="bx navy" style="background:#0D1428;color:#F9FAFB"><button class="cp" data-copy="#0D1428" aria-label="Copy Midnight Navy HEX code #0D1428"><svg class="ico" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="5" y="5" width="9" height="9" rx="1.5"/><path d="M11 5V3.5A1.5 1.5 0 0 0 9.5 2h-6A1.5 1.5 0 0 0 2 3.5v6A1.5 1.5 0 0 0 3.5 11H5"/></svg><svg class="tick" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.8"/></svg><span>Copy HEX</span></button><div class="info"><b>Midnight Navy</b><span>HEX #0D1428</span><span>RGB 13, 20, 40</span></div></div><div class="bx copper" style="background:#A65437;color:#F9FAFB"><button class="cp" data-copy="#A65437" aria-label="Copy Copper Brown HEX code #A65437"><svg class="ico" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="5" y="5" width="9" height="9" rx="1.5"/><path d="M11 5V3.5A1.5 1.5 0 0 0 9.5 2h-6A1.5 1.5 0 0 0 2 3.5v6A1.5 1.5 0 0 0 3.5 11H5"/></svg><svg class="tick" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.8"/></svg><span>Copy HEX</span></button><div class="info"><b>Copper Brown</b><span>HEX #A65437</span><span>RGB 166, 84, 55</span></div></div><div class="bx off" style="background:#F9FAFB;color:#0D1428"><button class="cp" data-copy="#F9FAFB" aria-label="Copy Off White HEX code #F9FAFB"><svg class="ico" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="5" y="5" width="9" height="9" rx="1.5"/><path d="M11 5V3.5A1.5 1.5 0 0 0 9.5 2h-6A1.5 1.5 0 0 0 2 3.5v6A1.5 1.5 0 0 0 3.5 11H5"/></svg><svg class="tick" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.8"/></svg><span>Copy HEX</span></button><div class="info"><b>Off White</b><span>HEX #F9FAFB</span><span>RGB 249, 250, 251</span></div></div><div class="bx cloud" style="background:#E6EAF0;color:#0D1428"><button class="cp" data-copy="#E6EAF0" aria-label="Copy Cloud Silver HEX code #E6EAF0"><svg class="ico" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="5" y="5" width="9" height="9" rx="1.5"/><path d="M11 5V3.5A1.5 1.5 0 0 0 9.5 2h-6A1.5 1.5 0 0 0 2 3.5v6A1.5 1.5 0 0 0 3.5 11H5"/></svg><svg class="tick" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.8"/></svg><span>Copy HEX</span></button><div class="info"><b>Cloud Silver</b><span>HEX #E6EAF0</span><span>RGB 230, 234, 240</span></div></div><div class="bx ash" style="background:#6E6E6E;color:#F9FAFB"><button class="cp" data-copy="#6E6E6E" aria-label="Copy Slated Ash HEX code #6E6E6E"><svg class="ico" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="5" y="5" width="9" height="9" rx="1.5"/><path d="M11 5V3.5A1.5 1.5 0 0 0 9.5 2h-6A1.5 1.5 0 0 0 2 3.5v6A1.5 1.5 0 0 0 3.5 11H5"/></svg><svg class="tick" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.8"/></svg><span>Copy HEX</span></button><div class="info"><b>Slated Ash</b><span>HEX #6E6E6E</span><span>RGB 110, 110, 110</span></div></div></div></div></div></li><li class="item" data-id="typography" style="--n:4"><button class="hd" id="h-typography" aria-expanded="false" aria-controls="p-typography"><span class="num">05</span><span class="tt">Typography</span><svg class="chev" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 6l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button><div class="panel" id="p-typography" role="region" aria-labelledby="h-typography"><div class="inner"><h2>Typography</h2><p class="lead">Two typefaces, both free to download from Google Fonts. Where they aren’t installed, for example in Word, use the fallback shown under each one.</p>
-<div class="spec"><small>Primary typeface</small><h3 style="font-family:var(--sans)">Montserrat</h3><p class="glyphs" style="font-family:var(--sans)">ABCDEFGHIJKLMNOPQRSTUVWXYZ<br>abcdefghijklmnopqrstuvwxyz<br>1234567890 !@#$%&amp;*()</p><p class="note fb">If it isn’t installed, use <b>Arial</b>.</p><a class="btn" href="https://fonts.google.com/specimen/Montserrat" target="_blank" rel="noopener noreferrer">Get Montserrat</a></div>
-<div class="spec"><small>Secondary typeface</small><h3 style="font-family:var(--serif)">Lora</h3><p class="glyphs" style="font-family:var(--serif)">ABCDEFGHIJKLMNOPQRSTUVWXYZ<br>abcdefghijklmnopqrstuvwxyz<br>1234567890 !@#$%&amp;*()</p><p class="note fb">If it isn’t installed, use <b>Georgia</b>.</p><a class="btn" href="https://fonts.google.com/specimen/Lora" target="_blank" rel="noopener noreferrer">Get Lora</a></div></div></div></li><li class="item" data-id="letterhead" style="--n:5"><button class="hd" id="h-letterhead" aria-expanded="false" aria-controls="p-letterhead"><span class="num">06</span><span class="tt">Letterhead</span><svg class="chev" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 6l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button><div class="panel" id="p-letterhead" role="region" aria-labelledby="h-letterhead"><div class="inner"><h2>Letterhead</h2><p class="lead">The AMB Legal letterhead, shown in use on a sample letter.</p><div class="mock"><img class="mimg tall fade" width="941" height="1672" data-src="assets/img/letterhead-mockup.webp" alt="AMB Legal letterhead with a sample letter, laid on a desk"><div class="mside"><p class="note">The downloads are the blank letterhead template: the logo, rules and contact line only. They don’t include the sample letter shown here.</p><div class="acts col"><button class="btn" data-dl="lh-pdf1"><span class="lbl">Download PDF 1</span><svg class="ar" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M8 2v9M4 7l4 4 4-4M3 14h10"/></svg></button><button class="btn" data-dl="lh-pdf2"><span class="lbl">Download PDF 2</span><svg class="ar" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M8 2v9M4 7l4 4 4-4M3 14h10"/></svg></button><button class="btn" data-dl="lh-png"><span class="lbl">Download PNG</span><svg class="ar" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M8 2v9M4 7l4 4 4-4M3 14h10"/></svg></button></div></div></div></div></div></li><li class="item" data-id="business-card" style="--n:6"><button class="hd" id="h-business-card" aria-expanded="false" aria-controls="p-business-card"><span class="num">07</span><span class="tt">Business card</span><svg class="chev" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 6l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button><div class="panel" id="p-business-card" role="region" aria-labelledby="h-business-card"><div class="inner"><h2>Business card</h2><p class="lead">The AMB Legal business card, front and back, shown in use.</p><img class="mimg wide fade" width="1800" height="1350" data-src="assets/img/card-mockup.webp" alt="Two stacks of AMB Legal business cards, navy front with a copper logo and light back, on a pale grey surface"><p class="note">The download is the flat artwork for both sides of the card in one PDF, with the front on the left and the back on the right. It is not the mockup shown above. The editable Photoshop file opens in Google Drive.</p><div class="acts row"><button class="btn" data-dl="card-pdf"><span class="lbl">Download PDF</span><svg class="ar" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M8 2v9M4 7l4 4 4-4M3 14h10"/></svg></button><a class="btn" href="https://drive.google.com/drive/folders/1qMiF-zL3Y9oQr7gBSOb6-pC58o3F9qan?usp=sharing" target="_blank" rel="noopener noreferrer">Download editable PSD</a></div></div></div></li></ul>
-<div class="all"><button class="btn pri" id="all"><span class="lbl">Download all assets</span><svg class="ar" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M8 2v9M4 7l4 4 4-4M3 14h10"/></svg></button><p class="contact">Need another file, or unsure how to use the brand? Email <a href="mailto:jedestudios@gmail.com">jedestudios@gmail.com</a></p></div>
-</main>
-<div class="toast" id="toast" role="status" aria-live="polite"></div>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+<style>
+/* Loading screen: shown only when the script below asks for it, so it can never trap the page. */
+.intro{display:none}
+.load{overflow:hidden}
+.load .intro{display:block;position:fixed;inset:0;z-index:50;animation:gone 0s 9s forwards}
+.intro div{position:absolute;inset:0;clip-path:polygon(0 0,calc(100% + 42vh) 0,100% 100%,-42vh 100%)}
+.intro .edge{background:var(--copper)}
+.intro .face{background:var(--navy);display:grid;place-items:center}
+.intro svg{width:min(46vw,280px);overflow:visible;fill:#F9FAFB}
+.intro path{animation:.75s cubic-bezier(.16,1,.3,1) both}
+.intro .sl{animation-name:in-sl}.intro .tr{animation-name:in-tr;animation-delay:.18s}.intro .ba{animation-name:in-ba;animation-delay:.3s}.intro .b{animation-name:in-b;animation-delay:.5s}
+@keyframes in-sl{from{transform:translate(-60px,148px);opacity:0}}
+@keyframes in-tr{from{transform:translateY(-80px);opacity:0}}
+@keyframes in-ba{from{transform:translateY(70px);opacity:0}}
+@keyframes in-b{from{transform:translateX(90px);opacity:0}}
+@keyframes gone{to{visibility:hidden}}
+.intro.leave div{clip-path:polygon(calc(100% + 42vh) 0,calc(100% + 42vh) 0,100% 100%,100% 100%);transition:clip-path .65s cubic-bezier(.7,0,.2,1)}
+.intro.leave .edge{transition-delay:.1s}
+</style>
+<div class="intro" id="intro" aria-hidden="true"><div class="edge"></div><div class="face"><svg viewBox="4 21 213 86"><path class="sl" d="M38.1899 22.6186L56 22.6185L21.9977 106.397L4 106.397L38.1899 22.6186Z"/><path class="tr" d="M129.24 21.6187L96.4521 77.2817L63.1201 21.6187H129.24Z"/><path class="ba" d="M127.44 105.619H65.1601V50.6919L92.7598 96.019H99.7197L127.33 49.9653L127.44 105.619Z"/><path class="b" d="M142.28 105.619V21.6187H181.64C191.72 21.6187 199.4 23.6187 204.68 27.6187C209.96 31.5387 212.6 36.8187 212.6 43.4587C212.6 47.9387 211.56 51.7787 209.48 54.9787C207.4 58.0987 204.6 60.5387 201.08 62.2987C197.64 63.9787 193.88 64.8187 189.8 64.8187L191.96 60.4987C196.68 60.4987 200.92 61.3787 204.68 63.1387C208.44 64.8187 211.4 67.2987 213.56 70.5787C215.8 73.8587 216.92 77.9387 216.92 82.8187C216.92 90.0187 214.16 95.6187 208.64 99.6187C203.12 103.619 194.92 105.619 184.04 105.619H142.28ZM157.88 93.3787H183.08C188.92 93.3787 193.4 92.4187 196.52 90.4987C199.64 88.5787 201.2 85.4987 201.2 81.2587C201.2 77.0987 199.64 74.0587 196.52 72.1387C193.4 70.1387 188.92 69.1387 183.08 69.1387H156.68V57.0187H179.96C185.4 57.0187 189.56 56.0587 192.44 54.1387C195.4 52.2187 196.88 49.3387 196.88 45.4987C196.88 41.5787 195.4 38.6587 192.44 36.7387C189.56 34.8187 185.4 33.8587 179.96 33.8587H157.88V93.3787Z"/></svg></div></div>
 <script>
-const FILES={"primary-logo-color-svg": {"f": "AMB_Logo_Primary_Color.svg", "u": "files/primary-logo/AMB_Logo_Primary_Color.svg", "z": "Primary Logo Mark/AMB_Logo_Primary_Color.svg", "m": "image/svg+xml"}, "primary-logo-color-png": {"f": "AMB_Logo_Primary_Color.png", "u": "files/primary-logo/AMB_Logo_Primary_Color.png", "z": "Primary Logo Mark/AMB_Logo_Primary_Color.png", "m": "image/png"}, "primary-logo-white-svg": {"f": "AMB_Logo_Primary_White.svg", "u": "files/primary-logo/AMB_Logo_Primary_White.svg", "z": "Primary Logo Mark/AMB_Logo_Primary_White.svg", "m": "image/svg+xml"}, "primary-logo-white-png": {"f": "AMB_Logo_Primary_White.png", "u": "files/primary-logo/AMB_Logo_Primary_White.png", "z": "Primary Logo Mark/AMB_Logo_Primary_White.png", "m": "image/png"}, "primary-logo-black-svg": {"f": "AMB_Logo_Primary_Black.svg", "u": "files/primary-logo/AMB_Logo_Primary_Black.svg", "z": "Primary Logo Mark/AMB_Logo_Primary_Black.svg", "m": "image/svg+xml"}, "primary-logo-black-png": {"f": "AMB_Logo_Primary_Black.png", "u": "files/primary-logo/AMB_Logo_Primary_Black.png", "z": "Primary Logo Mark/AMB_Logo_Primary_Black.png", "m": "image/png"}, "monogram-color-svg": {"f": "AMB_Logo_Monogram_Color.svg", "u": "files/monogram/AMB_Logo_Monogram_Color.svg", "z": "Secondary Monogram Mark/AMB_Logo_Monogram_Color.svg", "m": "image/svg+xml"}, "monogram-color-png": {"f": "AMB_Logo_Monogram_Color.png", "u": "files/monogram/AMB_Logo_Monogram_Color.png", "z": "Secondary Monogram Mark/AMB_Logo_Monogram_Color.png", "m": "image/png"}, "monogram-white-svg": {"f": "AMB_Logo_Monogram_White.svg", "u": "files/monogram/AMB_Logo_Monogram_White.svg", "z": "Secondary Monogram Mark/AMB_Logo_Monogram_White.svg", "m": "image/svg+xml"}, "monogram-white-png": {"f": "AMB_Logo_Monogram_White.png", "u": "files/monogram/AMB_Logo_Monogram_White.png", "z": "Secondary Monogram Mark/AMB_Logo_Monogram_White.png", "m": "image/png"}, "monogram-black-svg": {"f": "AMB_Logo_Monogram_Black.svg", "u": "files/monogram/AMB_Logo_Monogram_Black.svg", "z": "Secondary Monogram Mark/AMB_Logo_Monogram_Black.svg", "m": "image/svg+xml"}, "monogram-black-png": {"f": "AMB_Logo_Monogram_Black.png", "u": "files/monogram/AMB_Logo_Monogram_Black.png", "z": "Secondary Monogram Mark/AMB_Logo_Monogram_Black.png", "m": "image/png"}, "icon-mark-color-svg": {"f": "AMB_Icon_Color.svg", "u": "files/icon-mark/AMB_Icon_Color.svg", "z": "Logo Icon Mark/AMB_Icon_Color.svg", "m": "image/svg+xml"}, "icon-mark-color-png": {"f": "AMB_Icon_Color.png", "u": "files/icon-mark/AMB_Icon_Color.png", "z": "Logo Icon Mark/AMB_Icon_Color.png", "m": "image/png"}, "icon-mark-white-svg": {"f": "AMB_Icon_White.svg", "u": "files/icon-mark/AMB_Icon_White.svg", "z": "Logo Icon Mark/AMB_Icon_White.svg", "m": "image/svg+xml"}, "icon-mark-white-png": {"f": "AMB_Icon_White.png", "u": "files/icon-mark/AMB_Icon_White.png", "z": "Logo Icon Mark/AMB_Icon_White.png", "m": "image/png"}, "icon-mark-black-svg": {"f": "AMB_Icon_Black.svg", "u": "files/icon-mark/AMB_Icon_Black.svg", "z": "Logo Icon Mark/AMB_Icon_Black.svg", "m": "image/svg+xml"}, "icon-mark-black-png": {"f": "AMB_Icon_Black.png", "u": "files/icon-mark/AMB_Icon_Black.png", "z": "Logo Icon Mark/AMB_Icon_Black.png", "m": "image/png"}, "lh-pdf1": {"f": "AMB_Letterhead_1.pdf", "u": "files/letterhead/AMB_Letterhead_1.pdf", "z": "Letterhead/AMB_Letterhead_1.pdf", "m": "application/pdf"}, "lh-pdf2": {"f": "AMB_Letterhead_2.pdf", "u": "files/letterhead/AMB_Letterhead_2.pdf", "z": "Letterhead/AMB_Letterhead_2.pdf", "m": "application/pdf"}, "lh-png": {"f": "AMB_Letterhead.png", "u": "files/letterhead/AMB_Letterhead.png", "z": "Letterhead/AMB_Letterhead.png", "m": "image/png"}, "card-pdf": {"f": "AMB_Business_Card.pdf", "u": "files/business-card/AMB_Business_Card.pdf", "z": "Business Card/AMB_Business_Card.pdf", "m": "application/pdf"}};
-const items=[...document.querySelectorAll('.item')],ids=items.map(i=>i.dataset.id);
-const wide=matchMedia('(min-width:900px)');
-let tt;function toast(m){const t=document.getElementById('toast');t.textContent=m;t.classList.add('show');clearTimeout(tt);tt=setTimeout(()=>t.classList.remove('show'),2400)}
-function load(li){li.querySelectorAll('img[data-src]').forEach(i=>{i.addEventListener('load',()=>i.classList.add('in'),{once:true});i.src=i.dataset.src;i.removeAttribute('data-src');if(i.complete&&i.naturalWidth)i.classList.add('in')})}
-function show(id){items.forEach(li=>{const on=li.dataset.id===id;li.classList.toggle('on',on);li.querySelector('.hd').setAttribute('aria-expanded',on);if(on)load(li)})}
-function route(){const h=location.hash.slice(1);show(ids.includes(h)?h:(wide.matches?ids[0]:null))}
-items.forEach(li=>li.querySelector('.hd').addEventListener('click',()=>{const id=li.dataset.id,open=li.classList.contains('on');
- if(open&&!wide.matches){show(null);history.replaceState(null,'',location.pathname+location.search)}else{show(id);history.replaceState(null,'',location.pathname+location.search+'#'+id)}
- if(!wide.matches&&!open)setTimeout(()=>li.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth',block:'start'}),50)}));
-document.querySelector('.menu').addEventListener('keydown',e=>{if(!wide.matches||!['ArrowDown','ArrowUp'].includes(e.key))return;
- const hs=items.map(i=>i.querySelector('.hd')),i=hs.indexOf(document.activeElement);if(i<0)return;e.preventDefault();
- const n=hs[(i+(e.key==='ArrowDown'?1:-1)+hs.length)%hs.length];n.focus();n.click()});
-addEventListener('hashchange',route);wide.addEventListener('change',route);route();
-const sleep=ms=>new Promise(r=>setTimeout(r,ms));
-async function copyText(v){try{await navigator.clipboard.writeText(v);return true}catch(e){try{const x=document.createElement('textarea');x.value=v;x.style.cssText='position:fixed;opacity:0';document.body.appendChild(x);x.select();const ok=document.execCommand('copy');x.remove();return ok}catch(_){return false}}}
-function browserSave(name,data){const u=URL.createObjectURL(data),a=document.createElement('a');a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),5000)}
-async function save(name,data){let d=null;try{d=window.claude&&await window.claude.use('downloads')}catch(e){}
- if(d){try{await d.save({filename:name,data});return true}catch(e){if(!e||e.code!=='declined')toast('Couldn’t save the file. Please try again.');return false}}
- if(window.claude){toast('Downloads aren’t available in this view. Please ask the sender for the files.');return false}
- browserSave(name,data);return true}
-async function grab(f){const r=await fetch(f.u);if(!r.ok)throw new Error(r.status);return new Blob([await r.arrayBuffer()],{type:f.m})}
-async function withState(btn,job){const l=btn.querySelector('.lbl'),o=l.textContent;btn.disabled=true;btn.classList.add('busy');l.textContent='Preparing…';let ok=false;
- try{ok=await job()}catch(e){toast('Couldn’t get the file. Check your connection and try again.')}
- btn.classList.remove('busy');if(ok){l.textContent='Saved';await sleep(1400)}l.textContent=o;btn.disabled=false}
-document.addEventListener('click',e=>{
- const b=e.target.closest('[data-dl]');if(b){if(!b.disabled){const f=FILES[b.dataset.dl];withState(b,async()=>save(f.f,await grab(f)))}return}
- const c=e.target.closest('[data-copy]');if(c&&!c.classList.contains('ok')){const v=c.dataset.copy;copyText(v).then(ok=>{if(!ok){toast('Copy this code: '+v);return}const s=c.querySelector('span'),o=s.textContent;c.classList.add('ok');s.textContent='Copied';toast(v+' copied');setTimeout(()=>{c.classList.remove('ok');s.textContent=o},1600)})}});
-document.getElementById('all').addEventListener('click',function(){withState(this,async()=>{if(!window.JSZip){toast('Couldn’t prepare the zip. Please try again.');return false}
- const z=new JSZip();await Promise.all(Object.values(FILES).map(async f=>z.file(f.z,await (await fetch(f.u)).arrayBuffer())));
- return save('AMB_Legal_Brand_Assets.zip',await z.generateAsync({type:'blob'}))})});
+/* Once per visit, and never for people who prefer less motion. The Claude preview plays it every time. */
+{let seen=false;try{seen=!!sessionStorage.getItem('amb-intro');sessionStorage.setItem('amb-intro','1')}catch(e){}
+if((!seen||window.claude)&&!matchMedia('(prefers-reduced-motion:reduce)').matches)document.documentElement.classList.add('load')}
+</script>
+
+<style>
+header{position:fixed;inset:0 0 auto;z-index:5;height:var(--bar);display:flex;align-items:center;gap:0 32px;padding:0 var(--pad);background:var(--bg);color:var(--ink);box-shadow:0 1px 0 var(--line);transition:color .45s .2s,background .25s}
+header.over{background:none;box-shadow:none;color:var(--on,#F9FAFB)}
+h1{font-size:1.05rem;font-weight:600;letter-spacing:-.01em;margin-right:auto}h1 a{display:flex;align-items:center;min-height:44px;width:max-content;text-decoration:none}h1 svg{display:block;height:28px;width:auto;aspect-ratio:482/100.5;transform:translateY(2px)}h1 span{position:absolute;opacity:0;pointer-events:none}
+nav{display:flex;gap:28px;font-size:.94rem;font-weight:500}
+nav a{text-decoration:none;padding:10px 0;border-bottom:2px solid transparent}nav a:hover,nav a[aria-current]{border-color:currentColor}
+header .btn{color:inherit;border-color:currentColor;min-height:44px}header .btn:hover{background:var(--copper);border-color:var(--copper);color:#fff}
+.menu{display:none}
+@media(max-width:760px){
+header{gap:0 10px}h1{font-size:1rem;white-space:nowrap}header .btn{padding:0 15px;font-size:.9rem}
+.menu{display:grid;place-items:center;flex:none;width:44px;height:44px;padding:0;border:1.5px solid currentColor;border-radius:4px;background:none}
+.menu i{grid-area:1/1;width:20px;height:2px;background:currentColor;transition:transform .25s}.menu i:first-child{transform:translateY(-4px)}.menu i:last-child{transform:translateY(4px)}
+.open .menu i:first-child{transform:rotate(45deg)}.open .menu i:last-child{transform:rotate(-45deg)}
+header.open{background:var(--navy);color:var(--off);box-shadow:none;transition:none}
+nav{position:fixed;inset:var(--bar) 0 0;flex-direction:column;justify-content:center;gap:0;padding:0 var(--pad) 10vh;overflow-y:auto;background:var(--navy);color:var(--off);visibility:hidden;clip-path:polygon(0 0,0 0,-40vw 100%,-40vw 100%);transition:clip-path .35s cubic-bezier(.4,0,.2,1),visibility 0s .35s}
+.open nav{visibility:visible;clip-path:polygon(0 0,calc(100% + 40vw) 0,100% 100%,-40vw 100%);transition:clip-path .45s cubic-bezier(.16,1,.3,1)}
+nav a{padding:clamp(10px,2.4svh,20px) 0;border:0;border-bottom:1px solid rgba(249,250,251,.2);font-size:clamp(1.5rem,min(8.5vw,8svh),2.4rem);letter-spacing:-.02em;line-height:1.15}
+nav a:hover{border-color:rgba(249,250,251,.2)}nav a[aria-current]{color:#E39A7C;border-color:#E39A7C}
+header :focus-visible{outline-color:currentColor}}
+@media(max-width:480px){h1 svg{height:25px}}
+</style>
+<header id="top" class="over"><h1><a href="#logos"><svg viewBox="4 21.5 482 100.5" aria-hidden="true"><path d="M142.28 105.619V21.6187H181.64C191.72 21.6187 199.4 23.6187 204.68 27.6187C209.96 31.5387 212.6 36.8187 212.6 43.4587C212.6 47.9387 211.56 51.7787 209.48 54.9787C207.4 58.0987 204.6 60.5387 201.08 62.2987C197.64 63.9787 193.88 64.8187 189.8 64.8187L191.96 60.4987C196.68 60.4987 200.92 61.3787 204.68 63.1387C208.44 64.8187 211.4 67.2987 213.56 70.5787C215.8 73.8587 216.92 77.9387 216.92 82.8187C216.92 90.0187 214.16 95.6187 208.64 99.6187C203.12 103.619 194.92 105.619 184.04 105.619H142.28ZM157.88 93.3787H183.08C188.92 93.3787 193.4 92.4187 196.52 90.4987C199.64 88.5787 201.2 85.4987 201.2 81.2587C201.2 77.0987 199.64 74.0587 196.52 72.1387C193.4 70.1387 188.92 69.1387 183.08 69.1387H156.68V57.0187H179.96C185.4 57.0187 189.56 56.0587 192.44 54.1387C195.4 52.2187 196.88 49.3387 196.88 45.4987C196.88 41.5787 195.4 38.6587 192.44 36.7387C189.56 34.8187 185.4 33.8587 179.96 33.8587H157.88V93.3787Z" fill="currentColor"/><path d="M127.44 105.619H65.1601V50.6919L92.7598 96.019H99.7197L127.33 49.9653L127.44 105.619Z" fill="currentColor"/><path d="M129.24 21.6187L96.4521 77.2817L63.1201 21.6187H129.24Z" fill="currentColor"/><path d="M38.1899 22.6186L56 22.6185L21.9977 106.397L4 106.397L38.1899 22.6186Z" fill="currentColor"/><path d="M240.848 101V28.2501H248.539V94.3486H289.278V101H240.848ZM318.696 101.52C313.014 101.52 308.026 100.342 303.73 97.9861C299.434 95.5611 296.074 92.27 293.649 88.1129C291.224 83.8865 290.012 79.0711 290.012 73.6668C290.012 68.2626 291.155 63.4818 293.441 59.3247C295.797 55.1676 298.984 51.9112 303.003 49.5554C307.091 47.1304 311.663 45.9179 316.721 45.9179C321.848 45.9179 326.387 47.0958 330.336 49.4515C334.354 51.7379 337.507 54.9944 339.793 59.2208C342.08 63.3779 343.223 68.1933 343.223 73.6668C343.223 74.0133 343.188 74.3943 343.119 74.81C343.119 75.1565 343.119 75.5375 343.119 75.9533H295.624V70.4451H339.17L336.26 72.6275C336.26 68.6783 335.394 65.1793 333.662 62.1308C331.999 59.0129 329.712 56.5879 326.802 54.8558C323.892 53.1236 320.532 52.2576 316.721 52.2576C312.98 52.2576 309.619 53.1236 306.64 54.8558C303.661 56.5879 301.34 59.0129 299.677 62.1308C298.014 65.2486 297.183 68.8168 297.183 72.8354V73.9786C297.183 78.1357 298.083 81.8079 299.885 84.995C301.756 88.1129 304.319 90.5725 307.576 92.3739C310.901 94.1061 314.677 94.9722 318.904 94.9722C322.229 94.9722 325.313 94.3832 328.153 93.2054C331.063 92.0275 333.558 90.2261 335.636 87.8011L339.793 92.5818C337.368 95.4918 334.32 97.7089 330.648 99.2332C327.045 100.757 323.061 101.52 318.696 101.52ZM377.365 121.682C372.377 121.682 367.596 120.954 363.023 119.499C358.45 118.044 354.743 115.966 351.903 113.264L355.644 107.651C358.208 109.938 361.36 111.739 365.102 113.056C368.912 114.441 372.931 115.134 377.157 115.134C384.086 115.134 389.178 113.506 392.435 110.25C395.691 107.062 397.319 102.074 397.319 95.2839V81.6693L398.359 72.3158L397.631 62.9622V46.4376H404.698V94.3486C404.698 103.771 402.377 110.665 397.735 115.03C393.162 119.465 386.372 121.682 377.365 121.682ZM376.014 98.9214C370.818 98.9214 366.141 97.8129 361.984 95.5957C357.827 93.3093 354.535 90.1568 352.11 86.1382C349.755 82.1197 348.577 77.5122 348.577 72.3158C348.577 67.1193 349.755 62.5465 352.11 58.5972C354.535 54.5786 357.827 51.4608 361.984 49.2437C366.141 47.0265 370.818 45.9179 376.014 45.9179C380.864 45.9179 385.229 46.9226 389.109 48.9319C392.989 50.9412 396.072 53.9204 398.359 57.8697C400.645 61.819 401.788 66.6343 401.788 72.3158C401.788 77.9972 400.645 82.8125 398.359 86.7618C396.072 90.7111 392.989 93.725 389.109 95.8036C385.229 97.8821 380.864 98.9214 376.014 98.9214ZM376.742 92.3739C380.76 92.3739 384.328 91.5425 387.446 89.8797C390.564 88.1475 393.024 85.7918 394.825 82.8125C396.626 79.764 397.527 76.265 397.527 72.3158C397.527 68.3665 396.626 64.9022 394.825 61.9229C393.024 58.9436 390.564 56.6226 387.446 54.9597C384.328 53.2276 380.76 52.3615 376.742 52.3615C372.792 52.3615 369.224 53.2276 366.037 54.9597C362.919 56.6226 360.459 58.9436 358.658 61.9229C356.926 64.9022 356.06 68.3665 356.06 72.3158C356.06 76.265 356.926 79.764 358.658 82.8125C360.459 85.7918 362.919 88.1475 366.037 89.8797C369.224 91.5425 372.792 92.3739 376.742 92.3739ZM455.267 101V88.9443L454.955 86.9697V66.8076C454.955 62.1654 453.639 58.5972 451.006 56.1029C448.442 53.6087 444.597 52.3615 439.47 52.3615C435.936 52.3615 432.576 52.9504 429.389 54.1283C426.201 55.3061 423.499 56.8651 421.282 58.8051L417.956 53.2969C420.728 50.9412 424.054 49.1397 427.934 47.8926C431.814 46.5762 435.901 45.9179 440.197 45.9179C447.264 45.9179 452.703 47.6847 456.514 51.2183C460.394 54.6826 462.334 59.9829 462.334 67.1193V101H455.267ZM436.456 101.52C432.368 101.52 428.8 100.861 425.751 99.545C422.772 98.1593 420.485 96.2886 418.892 93.9329C417.298 91.5079 416.501 88.7365 416.501 85.6186C416.501 82.7779 417.16 80.2143 418.476 77.9279C419.862 75.5722 422.079 73.7015 425.128 72.3158C428.245 70.8608 432.402 70.1333 437.599 70.1333H456.41V75.6415H437.807C432.541 75.6415 428.869 76.5768 426.79 78.4475C424.781 80.3182 423.776 82.6393 423.776 85.4107C423.776 88.5286 424.989 91.0229 427.414 92.8936C429.839 94.7643 433.234 95.6997 437.599 95.6997C441.756 95.6997 445.324 94.7643 448.304 92.8936C451.352 90.9536 453.569 88.1822 454.955 84.5793L456.618 89.6718C455.232 93.2747 452.807 96.15 449.343 98.2979C445.948 100.446 441.652 101.52 436.456 101.52ZM478.219 101V23.8851H485.598V101H478.219Z" fill="currentColor"/></svg><span>AMB Legal brand assets</span></a></h1>
+  <nav id="links" aria-label="Sections"><a href="#logos">Logos</a><a href="#colours">Colours</a><a href="#typefaces">Typefaces</a><a href="#stationery">Stationery</a></nav>
+  <button class="btn all" data-all>Download all</button><button class="menu" id="menu" aria-label="Open menu" aria-expanded="false" aria-controls="links"><i></i><i></i></button></header>
+
+<style>
+.stage{--s:42cqh;position:relative;flex:1 1 300px;min-height:300px;overflow:hidden;container-type:size;background:var(--navy);touch-action:pan-y}
+.layer{position:absolute;inset:0 calc(var(--s)*-1);display:grid;place-items:center;padding:var(--bar) 0 118px;clip-path:polygon(var(--s) 0,100% 0,calc(100% - var(--s)) 100%,0 100%)}
+.layer img{width:min(80cqw,1080px);height:min(46cqh,420px);object-fit:contain}
+.layer.move{transition:transform 1s cubic-bezier(.7,0,.2,1)}
+.info{position:absolute;inset:auto 0 0;z-index:2;display:flex;align-items:end;justify-content:space-between;gap:14px 40px;padding:0 var(--pad) 24px;color:var(--on,#F9FAFB);transition:color .45s .2s}
+.info b{font-weight:600}.info p{font-family:var(--serif);font-size:1rem;line-height:1.5}
+.info .row{flex:none;flex-wrap:nowrap}
+.info .btn{border-color:var(--on,#F9FAFB);color:var(--on,#F9FAFB);transition:background .45s .2s,color .45s .2s,border-color .45s .2s,opacity .15s}
+.info .btn.main{background:var(--on,#F9FAFB);color:var(--slide,#0D1428)}
+.info .btn:hover{background:none;text-decoration:underline;text-underline-offset:.25em}.info .btn.main:hover{background:var(--on,#F9FAFB)}
+.info :focus-visible{outline-color:var(--on,#F9FAFB)}
+/* Sheet tabs: the chosen one takes the colour of the view above it, so the two read as one sheet. */
+.sheets{flex:none;display:flex;height:52px;background:var(--field);overflow:hidden}
+.keys{flex:none;display:flex;padding:0 6px 0 calc(var(--pad) - 10px);position:relative;z-index:3;background:var(--field)}
+.keys button{width:32px;display:grid;place-items:center;padding:0;border:0;background:none}
+.keys svg{width:15px;height:15px;fill:currentColor}.keys button:hover svg{fill:var(--copper)}
+.keys .go,.off .hold{display:none}.off .go{display:block}
+.keys :focus-visible,.opts label:has(:focus-visible){outline:3px solid var(--copper);outline-offset:-4px}
+.opts{flex:1;display:flex;overflow-x:auto;scrollbar-width:none;padding:0 10px}.opts::-webkit-scrollbar{display:none}
+.opts label{position:relative;isolation:isolate;flex:1 0 auto;display:grid;place-items:center;padding:0 5px;font-size:.78rem;font-weight:500;white-space:nowrap;cursor:pointer}
+.opts input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.opts label::before{content:"";position:absolute;z-index:-1;inset:0;transform:skewX(-23deg);border-right:1px solid var(--line)}
+.opts i{position:absolute;left:0;right:0;bottom:0;height:5px;transform:translateX(-10px)}
+.opts label:hover::before{background:var(--bg)}
+.opts label:has(:checked){color:var(--on,#F9FAFB);font-weight:600}
+.opts label:has(:checked)::before{background:var(--slide,#0D1428);border-color:transparent}
+.opts label:has(:checked) i{display:none}
+.opts label:has(:checked)::after{content:"";position:absolute;left:0;right:0;bottom:0;height:5px;margin-left:-10px;margin-right:10px;background:var(--on,#F9FAFB);transform-origin:left;transform:scaleX(0);animation:fill 3.6s linear both}
+.still .opts label::after{animation-play-state:paused!important}
+@keyframes fill{to{transform:none}}
+@media(min-width:1500px){.opts label{font-size:.9rem;padding:0 12px}.sheets{height:58px}}
+@media(max-width:1340px){.opts label{font-size:.735rem}}
+@media(max-width:1270px){.opts label{padding:0 18px;font-size:.88rem}.keys button{width:38px}}
+@media(max-width:760px){.layer{padding-bottom:176px}.layer img{width:82cqw;height:min(40cqh,240px)}.info{flex-direction:column;align-items:stretch;padding-bottom:18px}.info p{font-size:.94rem;line-height:1.4}.info .btn{flex:1;padding:0 8px}.keys{padding-left:6px}}
+</style>
+<main>
+<section id="logos" class="screen" aria-label="Logos">
+  <div class="stage" id="stage" role="group" aria-roledescription="carousel" aria-label="Logo versions">
+    <div class="layer" style="background:#0D1428"><img src="files/primary-logo/AMB_Logo_Primary_White.svg" alt="AMB Legal primary logo in white on navy"></div>
+    <div class="info"><div><b id="ver">White logo for navy backgrounds</b><p id="about">The full logo with its descriptor line. Use it first, wherever there is room.</p><p>SVG for print and signs, PNG for Word, email and social media.</p></div>
+      <div class="row" id="saves"><button type="button" class="btn main" data-logo="svg">Download SVG</button><button type="button" class="btn" data-logo="png">Download PNG</button></div></div>
+  </div>
+  <form class="sheets" id="pick">
+    <div class="keys"><button type="button" data-step="-1" aria-label="Previous logo"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M12 1v14L3 8z"/></svg></button><button type="button" id="play" aria-label="Pause the carousel"><svg class="hold" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 2h3.5v12H3zM9.500 2H13v12H9.500z"/></svg><svg class="go" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1v14l11-7z"/></svg></button><button type="button" data-step="1" aria-label="Next logo"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 1v14l9-7z"/></svg></button></div>
+    <div class="opts" id="opts" role="radiogroup" aria-label="Choose a logo and background"></div>
+  </form>
+</section>
+
+<style>
+.tint{background:var(--field)}
+.head{display:flex;justify-content:space-between;align-items:end;gap:10px 48px;padding:clamp(14px,4.4svh,48px) var(--pad) clamp(14px,3.2svh,34px)}
+.head .text{max-width:50ch}
+.strip{flex:1;display:flex}
+.sw{flex:1;display:flex;flex-direction:column;justify-content:flex-end;padding:24px clamp(14px,1.8vw,28px)}
+.sw h3{font-weight:500;font-size:clamp(1.15rem,1.7vw,1.65rem);line-height:1.15;margin-bottom:14px}
+.sw button{display:flex;justify-content:space-between;gap:8px;width:100%;min-height:44px;align-items:center;padding:0;background:none;border:0;border-top:1px solid color-mix(in srgb,currentColor 35%,transparent);font-size:.9rem;font-weight:500;text-align:left;font-variant-numeric:tabular-nums}
+.sw button span:last-child{font-weight:600}
+.sw button:hover span:last-child{text-decoration:underline}
+.sw :focus-visible{outline-color:currentColor}
+@media(max-width:900px){.head{flex-direction:column;align-items:start}.head .text{font-size:.96rem;line-height:1.45}.strip{flex-direction:column}.sw{flex-grow:1!important;display:grid;grid-template-columns:1fr 1fr;align-content:end;gap:0 20px;padding:10px var(--pad) 4px}.sw h3{grid-column:1/-1;margin-bottom:4px}.sw button{font-size:.86rem}}
+@media(min-width:540px) and (max-width:900px){.sw{grid-template-columns:1.1fr 1fr 1fr;align-items:center;align-content:center;padding-block:4px}.sw h3{grid-column:auto;margin:0}.sw button{border:0}}
+</style>
+<section id="colours" class="screen under tint">
+  <div class="head"><h2>Colours</h2><p class="text">Navy leads, copper is the accent. Copy HEX for screens, RGB for Word.</p></div>
+  <div class="strip" id="strip"></div>
+</section>
+
+<style>
+.faces{flex:1;display:grid;grid-template-rows:1fr 1fr;padding:0 var(--pad) clamp(16px,3.4svh,40px)}
+.faces article{display:flex;flex-direction:column;justify-content:flex-end}
+.name{font-size:min(12.6vw,19svh);line-height:1;letter-spacing:-.04em;padding-bottom:.1em;margin-left:-.05em}
+.about{position:relative;display:grid;grid-template-columns:1fr 1fr 230px;align-items:center;gap:6px 24px;padding:clamp(8px,1.8svh,18px) 0}
+.about::before{content:"";position:absolute;inset:0 0 auto;height:2px;background:var(--ink)}
+.about p{font-weight:500}.about .btn{min-height:44px;justify-self:end}
+@media(max-width:699px){.about{grid-template-columns:1fr auto;font-size:.92rem}.about p{grid-column:1}.about p+p{color:var(--soft)}.about .btn{grid-area:1/2/3/3;padding:0 16px;font-size:.88rem}.about .btn span{position:absolute;opacity:0;pointer-events:none}}
+</style>
+<section id="typefaces" class="screen under">
+  <div class="head"><h2>Typefaces</h2><p class="text">Both are free from Google Fonts. If you can’t install them, use the substitute.</p></div>
+  <div class="faces">
+    <article><h3 class="name" style="font-weight:500">Montserrat</h3><div class="about"><p>Primary typeface</p><p>Substitute: Arial</p><a class="btn" href="https://fonts.google.com/specimen/Montserrat" target="_blank" rel="noopener noreferrer">Download<span>&nbsp;Montserrat</span></a></div></article>
+    <article><h3 class="name" style="font-family:var(--serif);font-weight:400">Lora</h3><div class="about"><p>Secondary typeface</p><p>Substitute: Georgia</p><a class="btn" href="https://fonts.google.com/specimen/Lora" target="_blank" rel="noopener noreferrer">Download<span>&nbsp;Lora</span></a></div></article>
+  </div>
+</section>
+
+<style>
+.items{flex:1;display:grid;grid-template:minmax(200px,1fr) auto/minmax(0,1fr) minmax(0,1fr)}
+.items figure{grid-row:1/3;display:grid;grid-template-rows:subgrid}
+.shot{position:relative;overflow:hidden}
+.shot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.items figcaption{display:flex;flex-wrap:wrap;align-items:center;align-content:start;justify-content:space-between;gap:12px 24px;padding:clamp(14px,2.6svh,28px) var(--pad) clamp(16px,3svh,34px)}
+.items .text{line-height:1.45}.items .btn{min-height:44px;padding:0 17px}
+@media(max-width:760px){.items figcaption{padding-inline:20px}.items .btn{padding:0 13px;font-size:.86rem}}
+@media(max-width:539px){.items{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:88%;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;column-gap:12px;padding-right:20px}.items figure{scroll-snap-align:start}.items figure:last-child img{object-position:12% 50%}.items .row{gap:8px}.items .btn{padding:0 11px;font-size:.84rem}.items figure+figure{scroll-snap-align:end}}
+</style>
+<section id="stationery" class="screen under tint">
+  <div class="head"><h2>Stationery</h2><p class="text">Print-ready artwork. The mockup pictures aren’t in the downloads.</p></div>
+  <div class="items">
+    <figure><div class="shot slash"><img style="object-position:44% 52%" width="2000" height="1125" src="assets/img/card-mockup.webp" alt="Two AMB Legal business cards on a dark desk, navy front with a copper logo and light back with the Abuja and Lagos addresses"></div><figcaption><div><h3>Business card</h3><p class="text">Front and back in one PDF</p></div><div class="row"><button class="btn main" data-dl="card-pdf">Download PDF</button><a class="btn" href="https://drive.google.com/drive/folders/1qMiF-zL3Y9oQr7gBSOb6-pC58o3F9qan?usp=sharing" target="_blank" rel="noopener noreferrer">Photoshop file</a></div></figcaption></figure>
+    <figure><div class="shot slash"><img width="1600" height="1600" src="assets/img/letterhead-mockup.webp" alt="Two sheets of the AMB Legal letterhead on silver, one showing the logo at the top and one the contact line and navy and copper band at the foot"></div><figcaption><div><h3>Letterhead</h3><p class="text">Blank, with logo and contacts</p></div><div class="row"><button class="btn main" data-dl="lh-pdf">Download PDF</button><button class="btn" data-dl="lh-png">Download PNG</button></div></figcaption></figure>
+  </div>
+</section>
+</main>
+
+<style>
+footer{background:var(--navy);color:var(--off);padding:clamp(48px,7vw,88px) var(--pad);display:flex;align-items:start;justify-content:space-between;gap:36px 48px}
+footer h2,footer p{white-space:nowrap}
+footer h2{font-size:clamp(1.2rem,3.1vw,2.9rem);margin-bottom:24px}
+footer p{font-family:var(--serif);font-size:clamp(.9rem,1.35vw,1.15rem);color:#d3d9e4}footer a{display:inline-block;margin-top:10px;color:#fff;font:600 1rem var(--sans)}
+footer .ask{padding-top:clamp(0px,.9vw,14px)}
+footer :focus-visible{outline-color:#fff}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);background:var(--ink);color:var(--bg);padding:13px 20px;border-radius:4px;font-size:.94rem;font-weight:500;opacity:0;pointer-events:none;transition:.2s;z-index:9;width:max-content;max-width:calc(100vw - 32px)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+@media(max-width:900px){footer{flex-direction:column}footer h2{font-size:min(5.9vw,2.2rem)}footer p{font-size:min(4vw,1.1rem)}}
+</style>
+<style>
+/* Headings wait as a faint ghost, then ink sweeps across at the logo's slant with a copper leading edge. */
+section,footer{--type:var(--ink)}footer{--type:#F9FAFB}
+:is(.wait,.come) :is(h2,.name){color:transparent;background:linear-gradient(113deg,var(--type) 0 44%,var(--copper) 47% 51%,color-mix(in srgb,var(--type) 16%,transparent) 54%) 100% 0/300% 100% no-repeat;-webkit-background-clip:text;background-clip:text;padding-bottom:.14em;margin-bottom:-.14em}
+footer h2{margin-bottom:0}footer .btn{margin-top:30px}
+.name{padding-bottom:.14em}:is(.wait,.come) .name{margin-bottom:0}
+.come :is(h2,.name){background-position:0 0;transition:background-position 1.15s cubic-bezier(.45,0,.15,1)}
+/* Small text comes into focus. */
+.wait :is(.head .text,.about p,figcaption>div:first-child,.ask){opacity:.25;filter:blur(6px);transform:translateY(12px)}
+.come :is(.head .text,.about p,figcaption>div:first-child,.ask){transition:opacity .6s .3s,filter .6s .3s,transform .6s .3s cubic-bezier(.16,1,.3,1)}
+.wait .shot{clip-path:polygon(0 0,0 0,-12vw 100%,-12vw 100%)}
+.come .shot{clip-path:polygon(0 0,calc(100% + 12vw) 0,100% 100%,-12vw 100%);transition:clip-path .8s cubic-bezier(.16,1,.3,1)}
+.wait .about::before{transform:scaleX(0)}
+.come .about::before{transform-origin:left;transition:transform .9s cubic-bezier(.16,1,.3,1)}
+.wait .sw{clip-path:inset(100% 0 0 0)}
+.come .sw{clip-path:inset(0);transition:clip-path .65s cubic-bezier(.16,1,.3,1)}
+.come .sw:nth-child(2){transition-delay:.06s}.come .sw:nth-child(3){transition-delay:.12s}.come .sw:nth-child(4){transition-delay:.18s}.come .sw:nth-child(5){transition-delay:.24s}
+.come .name{transition-delay:.15s}
+.come :is(article,figure)+:is(article,figure) :is(.name,.shot,.about::before){transition-delay:.3s}
+</style>
+<style>
+/* Scroll dial: no box. The marks are cut from a layer that reads the page behind them,
+   so they turn light on dark areas and dark on light ones. Don't give .dial opacity, filter or
+   mask: that would stop the marks from seeing the page. */
+.dial{--w:clamp(14px,calc(var(--pad) - 14px),40px);--h:176px;position:fixed;z-index:4;right:0;top:50%;width:var(--w);height:var(--h);margin-top:calc(var(--h)/-2)}
+.marks{--y:0px;--line:linear-gradient(#000,#000) 0 50%/100% 2px no-repeat;--rule:var(--ruler) 0 calc(var(--h)/2 + var(--y))/100% 282px no-repeat;--fade:linear-gradient(transparent,#000 35%,#000 65%,transparent);position:absolute;inset:0;pointer-events:none;opacity:.85;-webkit-backdrop-filter:blur(5px) grayscale(1) contrast(12) invert(1);backdrop-filter:blur(5px) grayscale(1) contrast(12) invert(1);-webkit-mask:var(--line),var(--rule),var(--fade);-webkit-mask-composite:source-over,source-in;mask:var(--line),var(--rule),var(--fade);mask-composite:add,intersect}
+.slot{position:absolute;inset:0;overflow:hidden}
+.scale{position:absolute;left:0;right:0;top:calc(var(--h)/2)}
+.scale button{position:absolute;left:0;width:100%;height:44px;margin-top:-22px;padding:0;border:0;background:none}
+.dial :focus-visible{outline-offset:-3px}
+.here{position:fixed;z-index:4;right:calc(clamp(14px,var(--pad) - 14px,40px) + 10px);top:50%;transform:translate(6px,-50%);color:#fff;mix-blend-mode:difference;font-size:.86rem;font-weight:600;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .2s,transform .2s}
+.dial:is(:hover,:focus-within)+.here{opacity:1;transform:translate(0,-50%)}
+@media(max-width:760px){.dial{--h:140px;pointer-events:none}}
+/* phones held sideways, and very small phones */
+@media(max-height:480px) and (min-width:541px){.info p{display:none}.info{flex-direction:row;align-items:center;padding-bottom:14px}.info .btn{flex:none;padding:0 18px;min-height:44px}.layer{padding-bottom:72px}.layer img{height:42cqh}.sheets{height:46px}}
+@media(max-width:374px){h1 svg{height:20px}.sw button{font-size:.76rem;gap:4px}.sw button span{white-space:nowrap}header .btn{padding:0 11px;font-size:.84rem}.items .btn{padding:0 9px;font-size:.78rem}.items figcaption{padding-inline:16px}.info p,.head .text{font-size:.9rem}}
+</style>
+<footer>
+  <div><h2>Take the whole kit with you</h2><button class="btn main" data-all>Download all assets</button></div>
+  <div class="ask"><p>Need another file, or not sure how to use one?</p><a href="mailto:jedestudios@gmail.com">jedestudios@gmail.com</a></div>
+</footer>
+<div class="dial" id="dial" role="navigation" aria-label="Scroll dial"><div class="marks" id="marks"></div><div class="slot"><div class="scale" id="scale"></div></div></div><div class="here" id="here" aria-hidden="true">Logos</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js" defer></script>
+<script>
+{
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+/* ---- files ---- */
+const MARKS={primary:{dir:'primary-logo',base:'AMB_Logo_Primary',zip:'Primary Logo Mark',name:'primary logo',about:'The full logo with its descriptor line. Use it first, wherever there is room.'},
+ monogram:{dir:'monogram',base:'AMB_Logo_Monogram',zip:'Secondary Monogram Mark',name:'monogram',about:'The logo without its descriptor line, for places where the full one is too tall or detailed.'},
+ icon:{dir:'icon-mark',base:'AMB_Icon',zip:'Logo Icon Mark',name:'icon',about:'The AMB symbol on its own, for small spaces such as profile images and stamps.'}};
+const ON={navy:{bg:'#0D1428',V:'White',say:'White'},white:{bg:'#F9FAFB',V:'Color',say:'Navy',dark:1},silver:{bg:'#E6EAF0',V:'Black',say:'Black',dark:1},brown:{bg:'#A65437',V:'White',say:'White'}};
+const TYPE={svg:'image/svg+xml',png:'image/png',pdf:'application/pdf'};
+const file=(dir,f,zip)=>({f,u:`files/${dir}/${f}`,z:`${zip}/${f}`,m:TYPE[f.split('.').pop()]});
+const logo=(m,v,x)=>file(MARKS[m].dir,`${MARKS[m].base}_${ON[v].V}.${x}`,MARKS[m].zip);
+const DOCS={'card-pdf':file('business-card','AMB_Business_Card.pdf','Business Card'),'lh-pdf':file('letterhead','AMB_Letterhead.pdf','Letterhead'),'lh-png':file('letterhead','AMB_Letterhead.png','Letterhead')};
+const ALL=[...Object.keys(MARKS).flatMap(m=>['navy','white','silver'].flatMap(v=>['svg','png'].map(x=>logo(m,v,x)))),...Object.values(DOCS)];
+
+/* ---- saving ---- */
+let tt;const toast=m=>{const t=$('#toast');t.textContent=m;t.classList.add('show');clearTimeout(tt);tt=setTimeout(()=>t.classList.remove('show'),2600)};
+const grab=async f=>{const r=await fetch(f.u);if(!r.ok)throw Error(r.status);return new Blob([await r.arrayBuffer()],{type:f.m})};
+async function save(filename,data){
+  if(window.claude){const d=await window.claude.use('downloads').catch(()=>null);
+    if(!d){toast('Downloads aren’t available in this preview.');return false}
+    try{await d.save({filename,data});return true}catch(e){if(e?.code!=='declined')toast('Couldn’t save the file. Try again.');return false}}
+  const u=URL.createObjectURL(data),a=Object.assign(document.createElement('a'),{href:u,download:filename});document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),5000);return true}
+async function run(b,job){const o=b.textContent;b.style.minWidth=b.offsetWidth+'px';b.disabled=true;b.textContent='Preparing…';let ok=false;
+  try{ok=await job()}catch(e){toast('Couldn’t get the file. Check your connection and try again.')}
+  if(ok){b.textContent='Saved';await new Promise(r=>setTimeout(r,1300))}b.textContent=o;b.disabled=false}
+const get=f=>async()=>save(f.f,await grab(f));
+
+/* ---- logo carousel: brown is the secondary set, so it comes last ---- */
+const SLIDES=[...['primary','monogram','icon'].flatMap(m=>['navy','white','silver'].map(v=>[m,v])),...['primary','monogram','icon'].map(m=>[m,'brown'])];
+const cap=t=>t[0].toUpperCase()+t.slice(1),stage=$('#stage'),form=$('#pick'),sec=$('#logos'),bar=$('#top'),calm=matchMedia('(prefers-reduced-motion:reduce)');
+$('#opts').innerHTML=SLIDES.map(([m,v],i)=>`<label><input type="radio" name="logo" value="${i}"${i?'':' checked'}>${cap(m)} ${v}<i style="background:${ON[v].bg}"></i></label>`).join('');
+SLIDES.forEach(([m,v])=>{new Image().src=logo(m,v,'svg').u});
+let at=0,turn=0;
+async function go(n,back){
+  if(n===at)return;at=n;const k=++turn,[m,v]=SLIDES[n],o=ON[v];
+  form.elements.logo[n].checked=true;
+  const row=$('#opts'),tab=row.children[n];row.scrollTo({left:tab.offsetLeft-row.offsetLeft-(row.clientWidth-tab.offsetWidth)/2,behavior:calm.matches?'auto':'smooth'});
+  $('#ver').textContent=`${o.say} logo for ${v} backgrounds`;$('#about').textContent=MARKS[m].about;
+  const l=document.createElement('div');l.className='layer';l.style.background=o.bg;
+  const i=new Image();i.alt=`AMB Legal ${MARKS[m].name} in ${o.say.toLowerCase()} on ${v}`;i.src=logo(m,v,'svg').u;l.append(i);
+  await i.decode().catch(()=>{});if(k!==turn)return;
+  const olds=$$('.layer',stage),old=olds.pop();olds.forEach(x=>x.remove());
+  old.classList.remove('move');old.style.transform='none';
+  sec.style.setProperty('--slide',o.bg);document.documentElement.style.setProperty('--on',o.dark?'#0D1428':'#F9FAFB');
+  if(calm.matches){old.replaceWith(l);return}
+  const d=back?-1:1,off=x=>`translateX(calc(${x}*(100cqw + var(--s) - 1px)))`;
+  l.style.transform=off(d);old.after(l);l.offsetWidth;
+  l.classList.add('move');old.classList.add('move');l.style.transform='none';old.style.transform=off(-d);
+  l.addEventListener('transitionend',()=>{if(k===turn)old.remove()},{once:true})}
+const step=d=>go((at+d+SLIDES.length)%SLIDES.length,d<0);
+
+/* The copper line in the chosen button is the timer: when it fills, the next logo comes in. */
+let off=false,over=false,seen=true,held=0,ht;
+const still=()=>sec.classList.toggle('still',document.documentElement.classList.contains('load')||off||bar.classList.contains('open')||over||held||!seen||document.hidden);
+const hold=()=>{held=1;clearTimeout(ht);ht=setTimeout(()=>{held=0;still()},8000);still()};
+form.addEventListener('animationend',e=>{if(e.animationName==='fill')step(1)});
+form.addEventListener('change',e=>{const n=+e.target.value;hold();go(n,n<at)});
+form.addEventListener('submit',e=>e.preventDefault());
+[form,$('#saves')].forEach(z=>{z.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse'){over=true;still()}});z.addEventListener('pointerleave',()=>{over=false;still()})});
+$$('[data-step]').forEach(b=>b.addEventListener('click',()=>{hold();step(+b.dataset.step)}));
+form.addEventListener('focusin',e=>{if(e.target.matches(':focus-visible'))hold()});
+document.addEventListener('visibilitychange',still);
+$('#play').addEventListener('click',e=>{off=!off;held=0;const b=e.currentTarget;b.classList.toggle('off',off);b.setAttribute('aria-label',off?'Play the carousel':'Pause the carousel');still()});
+if(calm.matches)$('#play').hidden=true;
+let x0=null;stage.addEventListener('touchstart',e=>{x0=e.touches[0].clientX},{passive:true});
+stage.addEventListener('touchend',e=>{const d=e.changedTouches[0].clientX-x0;if(Math.abs(d)>45){hold();step(d<0?1:-1)}},{passive:true});
+$$('[data-logo]').forEach(b=>b.addEventListener('click',()=>{hold();run(b,get(logo(...SLIDES[at],b.dataset.logo)))}));
+
+/* ---- loading screen: the icon always finishes and holds for a beat before the page opens; slow files add at most 3.5 seconds ---- */
+{const root=document.documentElement,intro=$('#intro');
+if(root.classList.contains('load')){still();
+  const nap=t=>new Promise(r=>setTimeout(r,t)),ready=Promise.all([document.fonts?.ready,$('.layer img').decode().catch(()=>{})]);
+  const built=Promise.all($$('path',intro).flatMap(p=>p.getAnimations()).map(a=>a.finished.catch(()=>{}))).then(()=>nap(500));
+  Promise.all([built,Promise.race([ready,nap(3500)])]).then(async()=>{intro.classList.add('leave');await nap(780);root.classList.remove('load');still()})}}
+
+/* ---- phone menu ---- */
+const menu=$('#menu'),small=matchMedia('(max-width:760px)');
+const setMenu=(on,back)=>{bar.classList.toggle('open',on);menu.setAttribute('aria-expanded',on);menu.setAttribute('aria-label',on?'Close menu':'Open menu');
+  document.documentElement.style.overflow=on?'hidden':'';[$('main'),$('footer'),$('#dial')].forEach(x=>x.inert=on);still();
+  if(on)$('#links a').focus({preventScroll:true});else if(back)menu.focus()};
+menu.addEventListener('click',()=>setMenu(!bar.classList.contains('open')));
+$('#links').addEventListener('click',e=>{if(e.target.closest('a')&&small.matches)setMenu(false)});
+addEventListener('keydown',e=>{if(e.key==='Escape'&&bar.classList.contains('open'))setMenu(false,true)});
+small.addEventListener('change',()=>setMenu(false));
+
+/* ---- fixed bar ---- */
+const parts=$$('main section');
+const onScroll=()=>{const top=stage.getBoundingClientRect().bottom;bar.classList.toggle('over',top>bar.offsetHeight);const s=top>0;if(s!==seen){seen=s;still()}
+  const cur=parts.filter(p=>p.getBoundingClientRect().top<innerHeight*.45).pop();$$('nav a').forEach(a=>a.hash==='#'+cur?.id?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'))};
+addEventListener('scroll',onScroll,{passive:true});addEventListener('resize',onScroll);onScroll();
+$$('[data-dl]').forEach(b=>b.addEventListener('click',()=>run(b,get(DOCS[b.dataset.dl]))));
+$$('[data-all]').forEach(b=>b.addEventListener('click',()=>run(b,async()=>{if(!window.JSZip){toast('Couldn’t prepare the zip. Try again.');return false}
+  const z=new JSZip();await Promise.all(ALL.map(async f=>z.file(f.z,await(await grab(f)).arrayBuffer())));return save('AMB_Legal_Brand_Assets.zip',await z.generateAsync({type:'blob'}))})));
+
+/* ---- colours ---- */
+const L='#F9FAFB',D='#0D1428';
+$('#strip').innerHTML=[['Midnight Navy','#0D1428','13, 20, 40',L,2],['Copper Brown','#A65437','166, 84, 55',L,1.5],['Slated Ash','#6E6E6E','110, 110, 110',L,1.1],['Cloud Silver','#E6EAF0','230, 234, 240',D,1.1],['Off White','#F9FAFB','249, 250, 251',D,1.1]]
+ .map(([n,h,r,c,g])=>`<div class="sw" style="background:${h};color:${c};flex-grow:${g}"><h3>${n}</h3><button data-copy="${h}" aria-label="Copy ${n} HEX ${h}"><span>${h}</span><span>Copy</span></button><button data-copy="${r}" aria-label="Copy ${n} RGB ${r}"><span>${r}</span><span>Copy</span></button></div>`).join('');
+async function copy(v){try{await navigator.clipboard.writeText(v);return true}catch(e){const x=document.createElement('textarea');x.value=v;x.style.cssText='position:fixed;opacity:0';document.body.append(x);x.select();let ok=false;try{ok=document.execCommand('copy')}catch(_){}x.remove();return ok}}
+$('#strip').addEventListener('click',async e=>{const b=e.target.closest('[data-copy]');if(!b)return;const ok=await copy(b.dataset.copy),s=b.lastElementChild;
+  toast(ok?`${b.dataset.copy} copied`:`Copy this code: ${b.dataset.copy}`);if(ok){s.textContent='Copied';setTimeout(()=>s.textContent='Copy',1500)}});
+
+/* ---- scroll dial ---- */
+{const stops=[...parts.map(p=>[p,p.id==='logos'?'Logos':$('h2',p).textContent]),[$('footer'),'Whole kit']],GAP=70,scale=$('#scale'),here=$('#here');
+scale.innerHTML=stops.map(([,n],i)=>`<button style="top:${i*GAP}px" aria-label="Go to ${n}"></button>`).join('');
+const marks=$('#marks'),ruler=Array.from({length:(stops.length-1)*5+1},(_,i)=>i%5?`<rect x='68' y='${i*GAP/5}' width='32' height='1' fill-opacity='.55'/>`:`<rect x='42' y='${i*GAP/5}' width='58' height='1.5' fill-opacity='.8'/>`).join('');
+marks.style.setProperty('--ruler',`url("data:image/svg+xml,${encodeURIComponent(`<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 282' width='100' height='282' preserveAspectRatio='none'>${ruler}</svg>`)}")`);
+const end=()=>document.documentElement.scrollHeight-innerHeight,top=i=>i===stops.length-1?end():Math.min(stops[i][0].offsetTop,end());
+$$('button',scale).forEach((b,i)=>b.addEventListener('click',()=>scrollTo({top:top(i),behavior:calm.matches?'auto':'smooth'})));
+const place=()=>{const y=scrollY;let i=0;while(i<stops.length-2&&y>=top(i+1))i++;const a=top(i),b=top(i+1);return i+Math.min(1,Math.max(0,(y-a)/((b-a)||1)))};
+let now=place(),run=0;
+const paint=()=>{scale.style.transform=`translateY(${-now*GAP}px)`;marks.style.setProperty('--y',-now*GAP+'px');here.textContent=stops[Math.round(now)][1]};
+const tick=()=>{const to=place(),d=to-now;if(calm.matches||Math.abs(d)<.002){now=to;paint();run=0;return}now+=d*.16;paint();run=requestAnimationFrame(tick)};
+const wake=()=>{if(!run)run=requestAnimationFrame(tick)};
+addEventListener('scroll',wake,{passive:true});
+addEventListener('resize',wake);paint()}
+
+/* ---- scroll entrance ---- */
+if(!calm.matches&&'IntersectionObserver' in window){
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){io.unobserve(e.target);e.target.classList.add('come');e.target.classList.remove('wait')}}),{threshold:.3});
+  [...parts.slice(1),$('footer')].forEach(p=>{p.classList.add('wait');io.observe(p)})}
+}
 </script>
 </body>
 </html>
