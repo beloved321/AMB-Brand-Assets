@@ -54,15 +54,15 @@ button{font:inherit;color:inherit;cursor:pointer}
 .intro .edge{background:var(--copper)}
 .intro .face{background:var(--navy);display:grid;place-items:center}
 .intro svg{width:min(46vw,280px);overflow:visible;fill:#F9FAFB}
-.intro path{animation:.75s cubic-bezier(.16,1,.3,1) both}
-.intro .sl{animation-name:in-sl}.intro .tr{animation-name:in-tr;animation-delay:.18s}.intro .ba{animation-name:in-ba;animation-delay:.3s}.intro .b{animation-name:in-b;animation-delay:.5s}
+.intro path{animation:1.125s cubic-bezier(.16,1,.3,1) both}
+.intro .sl{animation-name:in-sl}.intro .tr{animation-name:in-tr;animation-delay:.27s}.intro .ba{animation-name:in-ba;animation-delay:.45s}.intro .b{animation-name:in-b;animation-delay:.75s}
 @keyframes in-sl{from{transform:translate(-60px,148px);opacity:0}}
 @keyframes in-tr{from{transform:translateY(-80px);opacity:0}}
 @keyframes in-ba{from{transform:translateY(70px);opacity:0}}
 @keyframes in-b{from{transform:translateX(90px);opacity:0}}
 @keyframes gone{to{visibility:hidden}}
-.intro.leave div{clip-path:polygon(calc(100% + 42vh) 0,calc(100% + 42vh) 0,100% 100%,100% 100%);transition:clip-path .65s cubic-bezier(.7,0,.2,1)}
-.intro.leave .edge{transition-delay:.1s}
+.intro.leave div{clip-path:polygon(calc(100% + 42vh) 0,calc(100% + 42vh) 0,100% 100%,100% 100%);transition:clip-path .975s cubic-bezier(.7,0,.2,1)}
+.intro.leave .edge{transition-delay:.15s}
 </style>
 <div class="intro" id="intro" aria-hidden="true"><div class="edge"></div><div class="face"><svg viewBox="4 21 213 86"><path class="sl" d="M38.1899 22.6186L56 22.6185L21.9977 106.397L4 106.397L38.1899 22.6186Z"/><path class="tr" d="M129.24 21.6187L96.4521 77.2817L63.1201 21.6187H129.24Z"/><path class="ba" d="M127.44 105.619H65.1601V50.6919L92.7598 96.019H99.7197L127.33 49.9653L127.44 105.619Z"/><path class="b" d="M142.28 105.619V21.6187H181.64C191.72 21.6187 199.4 23.6187 204.68 27.6187C209.96 31.5387 212.6 36.8187 212.6 43.4587C212.6 47.9387 211.56 51.7787 209.48 54.9787C207.4 58.0987 204.6 60.5387 201.08 62.2987C197.64 63.9787 193.88 64.8187 189.8 64.8187L191.96 60.4987C196.68 60.4987 200.92 61.3787 204.68 63.1387C208.44 64.8187 211.4 67.2987 213.56 70.5787C215.8 73.8587 216.92 77.9387 216.92 82.8187C216.92 90.0187 214.16 95.6187 208.64 99.6187C203.12 103.619 194.92 105.619 184.04 105.619H142.28ZM157.88 93.3787H183.08C188.92 93.3787 193.4 92.4187 196.52 90.4987C199.64 88.5787 201.2 85.4987 201.2 81.2587C201.2 77.0987 199.64 74.0587 196.52 72.1387C193.4 70.1387 188.92 69.1387 183.08 69.1387H156.68V57.0187H179.96C185.4 57.0187 189.56 56.0587 192.44 54.1387C195.4 52.2187 196.88 49.3387 196.88 45.4987C196.88 41.5787 195.4 38.6587 192.44 36.7387C189.56 34.8187 185.4 33.8587 179.96 33.8587H157.88V93.3787Z"/></svg></div></div>
 <script>
@@ -329,7 +329,7 @@ $$('[data-logo]').forEach(b=>b.addEventListener('click',()=>{hold();run(b,get(lo
 if(root.classList.contains('load')){still();
   const nap=t=>new Promise(r=>setTimeout(r,t)),ready=Promise.all([document.fonts?.ready,$('.layer img').decode().catch(()=>{})]);
   const built=Promise.all($$('path',intro).flatMap(p=>p.getAnimations()).map(a=>a.finished.catch(()=>{}))).then(()=>nap(500));
-  Promise.all([built,Promise.race([ready,nap(3500)])]).then(async()=>{intro.classList.add('leave');await nap(780);root.classList.remove('load');still()})}}
+  Promise.all([built,Promise.race([ready,nap(3500)])]).then(async()=>{intro.classList.add('leave');await nap(1150);root.classList.remove('load');still()})}}
 
 /* ---- phone menu ---- */
 const menu=$('#menu'),small=matchMedia('(max-width:760px)');
