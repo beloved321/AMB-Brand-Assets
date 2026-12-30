@@ -187,20 +187,38 @@ header :focus-visible{outline-color:currentColor}}
 </section>
 
 <style>
-.items{flex:1;display:grid;grid-template:minmax(200px,1fr) auto/minmax(0,1fr) minmax(0,1fr)}
-.items figure{grid-row:1/3;display:grid;grid-template-rows:subgrid}
-.shot{position:relative;overflow:hidden}
-.shot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.items figcaption{display:flex;flex-wrap:wrap;align-items:center;align-content:start;justify-content:space-between;gap:12px 24px;padding:clamp(14px,2.6svh,28px) var(--pad) clamp(16px,3svh,34px)}
-.items .text{line-height:1.45}.items .btn{min-height:44px;padding:0 17px}
-@media(max-width:760px){.items figcaption{padding-inline:20px}.items .btn{padding:0 13px;font-size:.86rem}}
-@media(max-width:539px){.items{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:88%;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;column-gap:12px;padding-right:20px}.items figure{scroll-snap-align:start}.items figure:last-child img{object-position:12% 50%}.items .row{gap:8px}.items .btn{padding:0 11px;font-size:.84rem}.items figure+figure{scroll-snap-align:end}}
+.desk{display:grid;grid-template:auto minmax(0,1fr)/minmax(0,2fr) minmax(0,3fr);min-height:100vh;min-height:100svh;background:var(--field)}
+.desk h2{padding:clamp(18px,5svh,52px) var(--pad) 0}
+.desk .shot{grid-area:1/2/3/3;position:relative;overflow:hidden;min-height:220px;background:var(--navy)}
+.shot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:46% 50%}
+.shot img.new{animation:swap .8s cubic-bezier(.6,0,.15,1) both}
+@keyframes swap{from{clip-path:polygon(0 0,0 0,-42vh 100%,-42vh 100%)}to{clip-path:polygon(0 0,calc(100% + 42vh) 0,100% 100%,-42vh 100%)}}
+.pieces{align-self:end;padding:20px clamp(20px,2.6vw,40px) clamp(18px,4svh,44px) var(--pad)}
+.pieces h3{font-size:.94rem;font-weight:600;letter-spacing:0;margin:0}
+.pieces ul{list-style:none;margin:0;padding:0}
+.pieces li{position:relative;display:flex;align-items:center;gap:8px;border-bottom:1px solid var(--line)}
+.pieces li::after{content:"";position:absolute;inset:auto 0 -1px;height:2px;background:var(--copper);transform:scaleX(0);transform-origin:right;transition:transform .3s}
+.pieces li.on::after{transform:none;transform-origin:left;transition:transform .6s cubic-bezier(.16,1,.3,1)}
+.who{flex:1;min-height:clamp(54px,9.2svh,84px);padding:0;border:0;background:none;text-align:left;font:400 clamp(1.45rem,min(2.5vw,4.6svh),2.5rem)/1.1 var(--serif);letter-spacing:-.015em;color:var(--soft);transition:color .25s}
+.who:hover,.on .who{color:var(--ink)}
+.get{flex:none;min-width:88px;min-height:44px;padding:0 14px;gap:8px;font-size:.9rem}
+.get svg{width:12px;height:14px;fill:none;stroke:currentColor;stroke-width:1.8}
+.on .get:not(.alt){background:var(--copper);border-color:var(--copper);color:#fff}.on .get:not(.alt):hover{background:#8b442b;border-color:#8b442b}
+.more{display:flex;flex-wrap:wrap;gap:0 26px;margin:4px 0 clamp(10px,3svh,30px)}
+.more>*{display:inline-flex;align-items:center;min-height:44px;padding:0;border:0;background:none;font-size:.94rem;font-weight:500;text-decoration:underline;text-underline-offset:.28em;text-decoration-thickness:1px}.more>:hover{text-decoration-thickness:2px}
+@media(max-width:1000px){.desk{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.who{font-size:1.4rem}.pieces{padding-right:20px}.more{gap:0 20px}}
+@media(max-width:540px),(max-width:1000px) and (orientation:portrait){.desk{grid-template:auto minmax(200px,1fr) auto/minmax(0,1fr)}#stationery h2{padding:16px var(--pad) 14px;margin:0}.desk .shot{grid-area:auto;min-height:200px}.pieces{align-self:auto;padding:16px var(--pad) 14px}.who{min-height:54px;font-size:1.42rem}.more{margin-bottom:6px}}
+@media(max-height:480px) and (min-width:541px){.pieces h3{display:none}.who{min-height:48px}.more{margin-bottom:0}}
 </style>
-<section id="stationery" class="screen under tint">
-  <div class="head"><h2>Stationery</h2><p class="text">Print-ready artwork. The mockup pictures aren’t in the downloads.</p></div>
-  <div class="items">
-    <figure><div class="shot slash"><img style="object-position:44% 52%" width="2000" height="1125" src="assets/img/card-mockup.webp" alt="Two AMB Legal business cards on a dark desk, navy front with a copper logo and light back with the Abuja and Lagos addresses"></div><figcaption><div><h3>Business card</h3><p class="text">Front and back in one PDF</p></div><div class="row"><button class="btn main" data-dl="card-pdf">Download PDF</button><a class="btn" href="https://drive.google.com/drive/folders/1qMiF-zL3Y9oQr7gBSOb6-pC58o3F9qan?usp=sharing" target="_blank" rel="noopener noreferrer">Photoshop file</a></div></figcaption></figure>
-    <figure><div class="shot slash"><img width="1600" height="1600" src="assets/img/letterhead-mockup.webp" alt="Two sheets of the AMB Legal letterhead on silver, one showing the logo at the top and one the contact line and navy and copper band at the foot"></div><figcaption><div><h3>Letterhead</h3><p class="text">Blank, with logo and contacts</p></div><div class="row"><button class="btn main" data-dl="lh-pdf">Download PDF</button><button class="btn" data-dl="lh-png">Download PNG</button></div></figcaption></figure>
+<section id="stationery" class="desk under">
+  <h2>Stationery</h2>
+  <div class="shot" id="shot"><img width="1760" height="1210" src="assets/img/card-anyakora.webp" alt="Anyakora Araka’s business card, front and back, on a dark desk"></div>
+  <div class="pieces" id="pieces">
+    <h3>Business cards</h3>
+    <ul><li data-piece="anyakora" class="on"><button class="who" aria-pressed="true">Anyakora Araka</button><button class="btn get" data-dl="card-anyakora" data-busy="Wait…" aria-label="Download Anyakora Araka’s card, PDF"><svg viewBox="0 0 12 14" aria-hidden="true"><path d="M6 1v9M2 6.500l4 4 4-4M1 13h10"/></svg>PDF</button></li><li data-piece="bidemi"><button class="who" aria-pressed="false">Bidemi Ojo</button><button class="btn get" data-dl="card-bidemi" data-busy="Wait…" aria-label="Download Bidemi Ojo’s card, PDF"><svg viewBox="0 0 12 14" aria-hidden="true"><path d="M6 1v9M2 6.500l4 4 4-4M1 13h10"/></svg>PDF</button></li><li data-piece="mark"><button class="who" aria-pressed="false">Mark Asu-Obi</button><button class="btn get" data-dl="card-mark" data-busy="Wait…" aria-label="Download Mark Asu-Obi’s card, PDF"><svg viewBox="0 0 12 14" aria-hidden="true"><path d="M6 1v9M2 6.500l4 4 4-4M1 13h10"/></svg>PDF</button></li></ul>
+    <div class="more"><button id="allCards">Download all three</button><a href="https://drive.google.com/drive/folders/1qMiF-zL3Y9oQr7gBSOb6-pC58o3F9qan?usp=sharing" target="_blank" rel="noopener noreferrer">Open Photoshop file</a></div>
+    <h3>Office</h3>
+    <ul><li data-piece="letterhead"><button class="who" aria-pressed="false">Letterhead</button><button class="btn get" data-dl="lh-pdf" data-busy="Wait…" aria-label="Download letterhead, PDF"><svg viewBox="0 0 12 14" aria-hidden="true"><path d="M6 1v9M2 6.500l4 4 4-4M1 13h10"/></svg>PDF</button><button class="btn get alt" data-dl="lh-png" data-busy="Wait…" aria-label="Download letterhead, PNG"><svg viewBox="0 0 12 14" aria-hidden="true"><path d="M6 1v9M2 6.500l4 4 4-4M1 13h10"/></svg>PNG</button></li></ul>
   </div>
 </section>
 </main>
@@ -272,7 +290,7 @@ const ON={navy:{bg:'#0D1428',V:'White',say:'White'},white:{bg:'#F9FAFB',V:'Color
 const TYPE={svg:'image/svg+xml',png:'image/png',pdf:'application/pdf'};
 const file=(dir,f,zip)=>({f,u:`files/${dir}/${f}`,z:`${zip}/${f}`,m:TYPE[f.split('.').pop()]});
 const logo=(m,v,x)=>file(MARKS[m].dir,`${MARKS[m].base}_${ON[v].V}.${x}`,MARKS[m].zip);
-const DOCS={'card-pdf':file('business-card','AMB_Business_Card.pdf','Business Card'),'lh-pdf':file('letterhead','AMB_Letterhead.pdf','Letterhead'),'lh-png':file('letterhead','AMB_Letterhead.png','Letterhead')};
+const DOCS={'card-anyakora':file('business-card','AMB_Business_Card_Anyakora_Araka.pdf','Business Cards'),'card-bidemi':file('business-card','AMB_Business_Card_Bidemi_Ojo.pdf','Business Cards'),'card-mark':file('business-card','AMB_Business_Card_Mark_Asu-Obi.pdf','Business Cards'),'lh-pdf':file('letterhead','AMB_Letterhead.pdf','Letterhead'),'lh-png':file('letterhead','AMB_Letterhead.png','Letterhead')};
 const ALL=[...Object.keys(MARKS).flatMap(m=>['navy','white','silver'].flatMap(v=>['svg','png'].map(x=>logo(m,v,x)))),...Object.values(DOCS)];
 
 /* ---- saving ---- */
@@ -283,9 +301,9 @@ async function save(filename,data){
     if(!d){toast('Downloads aren’t available in this preview.');return false}
     try{await d.save({filename,data});return true}catch(e){if(e?.code!=='declined')toast('Couldn’t save the file. Try again.');return false}}
   const u=URL.createObjectURL(data),a=Object.assign(document.createElement('a'),{href:u,download:filename});document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),5000);return true}
-async function run(b,job){const o=b.textContent;b.style.minWidth=b.offsetWidth+'px';b.disabled=true;b.textContent='Preparing…';let ok=false;
+async function run(b,job){const o=b.innerHTML;b.style.minWidth=b.offsetWidth+'px';b.disabled=true;b.textContent=b.dataset.busy||'Preparing…';let ok=false;
   try{ok=await job()}catch(e){toast('Couldn’t get the file. Check your connection and try again.')}
-  if(ok){b.textContent='Saved';await new Promise(r=>setTimeout(r,1300))}b.textContent=o;b.disabled=false}
+  if(ok){b.textContent='Saved';await new Promise(r=>setTimeout(r,1300))}b.innerHTML=o;b.disabled=false}
 const get=f=>async()=>save(f.f,await grab(f));
 
 /* ---- logo carousel: brown is the secondary set, so it comes last ---- */
@@ -352,8 +370,23 @@ const onScroll=()=>{const top=stage.getBoundingClientRect().bottom;bar.classList
   const cur=parts.filter(p=>p.getBoundingClientRect().top<innerHeight*.45).pop();$$('nav a').forEach(a=>a.hash==='#'+cur?.id?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'))};
 addEventListener('scroll',onScroll,{passive:true});addEventListener('resize',onScroll);onScroll();
 $$('[data-dl]').forEach(b=>b.addEventListener('click',()=>run(b,get(DOCS[b.dataset.dl]))));
-$$('[data-all]').forEach(b=>b.addEventListener('click',()=>run(b,async()=>{if(!window.JSZip){toast('Couldn’t prepare the zip. Try again.');return false}
-  const z=new JSZip();await Promise.all(ALL.map(async f=>z.file(f.z,await(await grab(f)).arrayBuffer())));return save('AMB_Legal_Brand_Assets.zip',await z.generateAsync({type:'blob'}))})));
+const pack=(files,name)=>async()=>{if(!window.JSZip){toast('Couldn’t prepare the zip. Try again.');return false}
+  const z=new JSZip();await Promise.all(files.map(async f=>z.file(f.z,await(await grab(f)).arrayBuffer())));return save(name,await z.generateAsync({type:'blob'}))};
+$$('[data-all]').forEach(b=>b.addEventListener('click',()=>run(b,pack(ALL,'AMB_Legal_Brand_Assets.zip'))));
+
+/* ---- stationery: picking a piece changes the picture. To add one, add a row in #pieces, its picture here and its file to DOCS. ---- */
+{const PICS={anyakora:['card-anyakora','Anyakora Araka’s business card, front and back, on a dark desk'],bidemi:['card-bidemi','Bidemi Ojo’s business card, front and back, on a dark desk'],mark:['card-mark','Mark Asu-Obi’s business card, front and back, on a dark desk'],letterhead:['letterhead-mockup','Two sheets of the AMB Legal letterhead on silver']};
+const shot=$('#shot'),rows=$$('#pieces li'),src=k=>`assets/img/${PICS[k][0]}.webp`;let cur='anyakora',n=0,wait;
+const show=async k=>{if(k===cur)return;cur=k;const id=++n;
+  rows.forEach(r=>{const on=r.dataset.piece===k;r.classList.toggle('on',on);$('.who',r).setAttribute('aria-pressed',on)});
+  const i=new Image();i.src=src(k);i.alt=PICS[k][1];await i.decode().catch(()=>{});if(id!==n)return;
+  const olds=$$('img',shot);olds.slice(0,-1).forEach(x=>x.remove());i.className='new';shot.append(i);
+  const done=()=>{if(i.isConnected)while(shot.firstElementChild!==i)shot.firstElementChild.remove()};
+  if(calm.matches)done();else i.addEventListener('animationend',done,{once:true})};
+rows.forEach(r=>{const k=r.dataset.piece;r.addEventListener('click',()=>{clearTimeout(wait);show(k)});r.addEventListener('focusin',()=>show(k));
+  r.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse'){clearTimeout(wait);wait=setTimeout(()=>show(k),140)}});r.addEventListener('pointerleave',()=>clearTimeout(wait))});
+$('#allCards').addEventListener('click',e=>run(e.currentTarget,pack(Object.keys(DOCS).filter(d=>d.startsWith('card-')).map(d=>DOCS[d]),'AMB_Business_Cards.zip')));
+addEventListener('load',()=>setTimeout(()=>Object.keys(PICS).forEach(k=>{new Image().src=src(k)}),2500))}
 
 /* ---- colours ---- */
 const L='#F9FAFB',D='#0D1428';
