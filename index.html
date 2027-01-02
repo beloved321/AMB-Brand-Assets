@@ -40,7 +40,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 .row{display:flex;flex-wrap:wrap;gap:10px}
 .screen{display:flex;flex-direction:column;min-height:100vh;min-height:100svh}
 .under{padding-top:var(--bar)}
-@media(max-width:760px){:root{--bar:66px}}
+@media(max-width:900px){:root{--bar:66px}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -81,10 +81,10 @@ header{position:fixed;inset:0 0 auto;z-index:5;height:var(--bar);display:flex;al
 header.over{background:none;box-shadow:none;color:var(--on,#F9FAFB)}
 h1{font-size:1.05rem;font-weight:600;letter-spacing:-.01em;margin-right:auto}h1 a{display:flex;align-items:center;min-height:44px;width:max-content;text-decoration:none}h1 svg{display:block;height:28px;width:auto;aspect-ratio:482/100.5;transform:translateY(2px)}h1 span{position:absolute;opacity:0;pointer-events:none}
 nav{display:flex;gap:28px;font-size:.94rem;font-weight:500}
-nav a{text-decoration:none;padding:10px 0;border-bottom:2px solid transparent}nav a:hover,nav a[aria-current]{border-color:currentColor}
+nav a{white-space:nowrap;text-decoration:none;padding:10px 0;border-bottom:2px solid transparent}nav a:hover,nav a[aria-current]{border-color:currentColor}
 header .btn{color:inherit;border-color:currentColor;min-height:44px}header .btn:hover{background:var(--copper);border-color:var(--copper);color:#fff}
 .menu{display:none}
-@media(max-width:760px){
+@media(max-width:900px){
 header{gap:0 10px}h1{font-size:1rem;white-space:nowrap}header .btn{padding:0 15px;font-size:.9rem}
 .menu{display:grid;place-items:center;flex:none;width:44px;height:44px;padding:0;border:1.5px solid currentColor;border-radius:4px;background:none}
 .menu i{grid-area:1/1;width:20px;height:2px;background:currentColor;transition:transform .25s}.menu i:first-child{transform:translateY(-4px)}.menu i:last-child{transform:translateY(4px)}
@@ -98,7 +98,7 @@ header :focus-visible{outline-color:currentColor}}
 @media(max-width:480px){h1 svg{height:25px}}
 </style>
 <header id="top" class="over"><h1><a href="#logos"><svg viewBox="4 21.5 482 100.5" aria-hidden="true"><path d="M142.28 105.619V21.6187H181.64C191.72 21.6187 199.4 23.6187 204.68 27.6187C209.96 31.5387 212.6 36.8187 212.6 43.4587C212.6 47.9387 211.56 51.7787 209.48 54.9787C207.4 58.0987 204.6 60.5387 201.08 62.2987C197.64 63.9787 193.88 64.8187 189.8 64.8187L191.96 60.4987C196.68 60.4987 200.92 61.3787 204.68 63.1387C208.44 64.8187 211.4 67.2987 213.56 70.5787C215.8 73.8587 216.92 77.9387 216.92 82.8187C216.92 90.0187 214.16 95.6187 208.64 99.6187C203.12 103.619 194.92 105.619 184.04 105.619H142.28ZM157.88 93.3787H183.08C188.92 93.3787 193.4 92.4187 196.52 90.4987C199.64 88.5787 201.2 85.4987 201.2 81.2587C201.2 77.0987 199.64 74.0587 196.52 72.1387C193.4 70.1387 188.92 69.1387 183.08 69.1387H156.68V57.0187H179.96C185.4 57.0187 189.56 56.0587 192.44 54.1387C195.4 52.2187 196.88 49.3387 196.88 45.4987C196.88 41.5787 195.4 38.6587 192.44 36.7387C189.56 34.8187 185.4 33.8587 179.96 33.8587H157.88V93.3787Z" fill="currentColor"/><path d="M127.44 105.619H65.1601V50.6919L92.7598 96.019H99.7197L127.33 49.9653L127.44 105.619Z" fill="currentColor"/><path d="M129.24 21.6187L96.4521 77.2817L63.1201 21.6187H129.24Z" fill="currentColor"/><path d="M38.1899 22.6186L56 22.6185L21.9977 106.397L4 106.397L38.1899 22.6186Z" fill="currentColor"/><path d="M240.848 101V28.2501H248.539V94.3486H289.278V101H240.848ZM318.696 101.52C313.014 101.52 308.026 100.342 303.73 97.9861C299.434 95.5611 296.074 92.27 293.649 88.1129C291.224 83.8865 290.012 79.0711 290.012 73.6668C290.012 68.2626 291.155 63.4818 293.441 59.3247C295.797 55.1676 298.984 51.9112 303.003 49.5554C307.091 47.1304 311.663 45.9179 316.721 45.9179C321.848 45.9179 326.387 47.0958 330.336 49.4515C334.354 51.7379 337.507 54.9944 339.793 59.2208C342.08 63.3779 343.223 68.1933 343.223 73.6668C343.223 74.0133 343.188 74.3943 343.119 74.81C343.119 75.1565 343.119 75.5375 343.119 75.9533H295.624V70.4451H339.17L336.26 72.6275C336.26 68.6783 335.394 65.1793 333.662 62.1308C331.999 59.0129 329.712 56.5879 326.802 54.8558C323.892 53.1236 320.532 52.2576 316.721 52.2576C312.98 52.2576 309.619 53.1236 306.64 54.8558C303.661 56.5879 301.34 59.0129 299.677 62.1308C298.014 65.2486 297.183 68.8168 297.183 72.8354V73.9786C297.183 78.1357 298.083 81.8079 299.885 84.995C301.756 88.1129 304.319 90.5725 307.576 92.3739C310.901 94.1061 314.677 94.9722 318.904 94.9722C322.229 94.9722 325.313 94.3832 328.153 93.2054C331.063 92.0275 333.558 90.2261 335.636 87.8011L339.793 92.5818C337.368 95.4918 334.32 97.7089 330.648 99.2332C327.045 100.757 323.061 101.52 318.696 101.52ZM377.365 121.682C372.377 121.682 367.596 120.954 363.023 119.499C358.45 118.044 354.743 115.966 351.903 113.264L355.644 107.651C358.208 109.938 361.36 111.739 365.102 113.056C368.912 114.441 372.931 115.134 377.157 115.134C384.086 115.134 389.178 113.506 392.435 110.25C395.691 107.062 397.319 102.074 397.319 95.2839V81.6693L398.359 72.3158L397.631 62.9622V46.4376H404.698V94.3486C404.698 103.771 402.377 110.665 397.735 115.03C393.162 119.465 386.372 121.682 377.365 121.682ZM376.014 98.9214C370.818 98.9214 366.141 97.8129 361.984 95.5957C357.827 93.3093 354.535 90.1568 352.11 86.1382C349.755 82.1197 348.577 77.5122 348.577 72.3158C348.577 67.1193 349.755 62.5465 352.11 58.5972C354.535 54.5786 357.827 51.4608 361.984 49.2437C366.141 47.0265 370.818 45.9179 376.014 45.9179C380.864 45.9179 385.229 46.9226 389.109 48.9319C392.989 50.9412 396.072 53.9204 398.359 57.8697C400.645 61.819 401.788 66.6343 401.788 72.3158C401.788 77.9972 400.645 82.8125 398.359 86.7618C396.072 90.7111 392.989 93.725 389.109 95.8036C385.229 97.8821 380.864 98.9214 376.014 98.9214ZM376.742 92.3739C380.76 92.3739 384.328 91.5425 387.446 89.8797C390.564 88.1475 393.024 85.7918 394.825 82.8125C396.626 79.764 397.527 76.265 397.527 72.3158C397.527 68.3665 396.626 64.9022 394.825 61.9229C393.024 58.9436 390.564 56.6226 387.446 54.9597C384.328 53.2276 380.76 52.3615 376.742 52.3615C372.792 52.3615 369.224 53.2276 366.037 54.9597C362.919 56.6226 360.459 58.9436 358.658 61.9229C356.926 64.9022 356.06 68.3665 356.06 72.3158C356.06 76.265 356.926 79.764 358.658 82.8125C360.459 85.7918 362.919 88.1475 366.037 89.8797C369.224 91.5425 372.792 92.3739 376.742 92.3739ZM455.267 101V88.9443L454.955 86.9697V66.8076C454.955 62.1654 453.639 58.5972 451.006 56.1029C448.442 53.6087 444.597 52.3615 439.47 52.3615C435.936 52.3615 432.576 52.9504 429.389 54.1283C426.201 55.3061 423.499 56.8651 421.282 58.8051L417.956 53.2969C420.728 50.9412 424.054 49.1397 427.934 47.8926C431.814 46.5762 435.901 45.9179 440.197 45.9179C447.264 45.9179 452.703 47.6847 456.514 51.2183C460.394 54.6826 462.334 59.9829 462.334 67.1193V101H455.267ZM436.456 101.52C432.368 101.52 428.8 100.861 425.751 99.545C422.772 98.1593 420.485 96.2886 418.892 93.9329C417.298 91.5079 416.501 88.7365 416.501 85.6186C416.501 82.7779 417.16 80.2143 418.476 77.9279C419.862 75.5722 422.079 73.7015 425.128 72.3158C428.245 70.8608 432.402 70.1333 437.599 70.1333H456.41V75.6415H437.807C432.541 75.6415 428.869 76.5768 426.79 78.4475C424.781 80.3182 423.776 82.6393 423.776 85.4107C423.776 88.5286 424.989 91.0229 427.414 92.8936C429.839 94.7643 433.234 95.6997 437.599 95.6997C441.756 95.6997 445.324 94.7643 448.304 92.8936C451.352 90.9536 453.569 88.1822 454.955 84.5793L456.618 89.6718C455.232 93.2747 452.807 96.15 449.343 98.2979C445.948 100.446 441.652 101.52 436.456 101.52ZM478.219 101V23.8851H485.598V101H478.219Z" fill="currentColor"/></svg><span>AMB Legal brand assets</span></a></h1>
-  <nav id="links" aria-label="Sections"><a href="#logos">Logos</a><a href="#colours">Colours</a><a href="#typefaces">Typefaces</a><a href="#stationery">Stationery</a></nav>
+  <nav id="links" aria-label="Sections"><a href="#logos">Logos</a><a href="#colours">Colours</a><a href="#typefaces">Typefaces</a><a href="#stationery">Stationery</a><a href="https://drive.google.com/drive/folders/1qMiF-zL3Y9oQr7gBSOb6-pC58o3F9qan?usp=sharing" target="_blank" rel="noopener noreferrer" aria-label="Google Drive, opens in a new tab">Google Drive</a></nav>
   <button class="btn all" data-all>Download all</button><button class="menu" id="menu" aria-label="Open menu" aria-expanded="false" aria-controls="links"><i></i><i></i></button></header>
 
 <style>
@@ -135,14 +135,14 @@ header :focus-visible{outline-color:currentColor}}
 @media(min-width:1500px){.opts label{font-size:.9rem;padding:0 12px}.sheets{height:58px}}
 @media(max-width:1340px){.opts label{font-size:.735rem}}
 @media(max-width:1270px){.opts label{padding:0 18px;font-size:.88rem}.keys button{width:38px}}
-@media(max-width:760px){.layer{padding-bottom:176px}.layer img{width:82cqw;height:min(40cqh,240px)}.info{flex-direction:column;align-items:stretch;padding-bottom:18px}.info p{font-size:.94rem;line-height:1.4}.info .btn{flex:1;padding:0 8px}.keys{padding-left:6px}}
+@media(max-width:900px){.layer{padding-bottom:176px}.layer img{width:82cqw;height:min(40cqh,240px)}.info{flex-direction:column;align-items:stretch;padding-bottom:18px}.info p{font-size:.94rem;line-height:1.4}.info .btn{flex:1;padding:0 8px}.keys{padding-left:6px}}
 </style>
 <main>
 <section id="logos" class="screen" aria-label="Logos">
   <div class="stage" id="stage" role="group" aria-roledescription="carousel" aria-label="Logo versions">
     <div class="layer" style="background:#0D1428"><img src="files/primary-logo/AMB_Logo_Primary_White.svg" alt="AMB Legal primary logo in white on navy"></div>
-    <div class="info"><div><b id="ver">White logo for navy backgrounds</b><p id="about">The full logo with its descriptor line. Use it first, wherever there is room.</p><p>SVG for print and signs, PNG for Word, email and social media.</p></div>
-      <div class="row" id="saves"><button type="button" class="btn main" data-logo="svg">Download SVG</button><button type="button" class="btn" data-logo="png">Download PNG</button></div></div>
+    <div class="info"><div><b id="ver">White logo for navy backgrounds</b><p id="about">The full logo with its descriptor line. Use it first, wherever there is room.</p><p>PNG is a square with this background. SVG has no background, for printers and designers.</p></div>
+      <div class="row" id="saves"><button type="button" class="btn main" data-logo="png">Download PNG</button><button type="button" class="btn" data-logo="svg">Download SVG</button></div></div>
   </div>
   <form class="sheets" id="pick">
     <div class="keys"><button type="button" data-step="-1" aria-label="Previous logo"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M12 1v14L3 8z"/></svg></button><button type="button" id="play" aria-label="Pause the carousel"><svg class="hold" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 2h3.5v12H3zM9.500 2H13v12H9.500z"/></svg><svg class="go" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1v14l11-7z"/></svg></button><button type="button" data-step="1" aria-label="Next logo"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 1v14l9-7z"/></svg></button></div>
@@ -194,7 +194,12 @@ header :focus-visible{outline-color:currentColor}}
 .shot img.new{animation:swap .8s cubic-bezier(.6,0,.15,1) both}
 @keyframes swap{from{clip-path:polygon(0 0,0 0,-42vh 100%,-42vh 100%)}to{clip-path:polygon(0 0,calc(100% + 42vh) 0,100% 100%,-42vh 100%)}}
 .pieces{align-self:end;padding:20px clamp(20px,2.6vw,40px) clamp(18px,4svh,44px) var(--pad)}
-.pieces h3{font-size:.94rem;font-weight:600;letter-spacing:0;margin:0}
+.sets{display:flex;gap:32px;margin-bottom:clamp(14px,3.6svh,36px)}
+.sets button{position:relative;min-height:44px;padding:0;border:0;background:none;color:var(--soft);font-size:1rem;font-weight:600;transition:color .25s}
+.sets button:hover,.sets [aria-selected=true]{color:var(--ink)}
+.sets button::after{content:"";position:absolute;left:0;right:0;bottom:6px;height:2px;background:var(--ink);transform:scaleX(0);transform-origin:right;transition:transform .3s}
+.sets [aria-selected=true]::after{transform:none;transform-origin:left;transition:transform .5s cubic-bezier(.16,1,.3,1)}
+.panels{display:grid}.set{grid-area:1/1;min-width:0}.set[hidden]{display:block;visibility:hidden}
 .pieces ul{list-style:none;margin:0;padding:0}
 .pieces li{position:relative;display:flex;align-items:center;gap:8px;border-bottom:1px solid var(--line)}
 .pieces li::after{content:"";position:absolute;inset:auto 0 -1px;height:2px;background:var(--copper);transform:scaleX(0);transform-origin:right;transition:transform .3s}
@@ -204,21 +209,29 @@ header :focus-visible{outline-color:currentColor}}
 .get{flex:none;min-width:88px;min-height:44px;padding:0 14px;gap:8px;font-size:.9rem}
 .get svg{width:12px;height:14px;fill:none;stroke:currentColor;stroke-width:1.8}
 .on .get:not(.alt){background:var(--copper);border-color:var(--copper);color:#fff}.on .get:not(.alt):hover{background:#8b442b;border-color:#8b442b}
-.more{display:flex;flex-wrap:wrap;gap:0 26px;margin:4px 0 clamp(10px,3svh,30px)}
+.more{display:flex;flex-wrap:wrap;gap:0 26px;margin:4px 0 0}
 .more>*{display:inline-flex;align-items:center;min-height:44px;padding:0;border:0;background:none;font-size:.94rem;font-weight:500;text-decoration:underline;text-underline-offset:.28em;text-decoration-thickness:1px}.more>:hover{text-decoration-thickness:2px}
 @media(max-width:1000px){.desk{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.who{font-size:1.4rem}.pieces{padding-right:20px}.more{gap:0 20px}}
 @media(max-width:540px),(max-width:1000px) and (orientation:portrait){.desk{grid-template:auto minmax(200px,1fr) auto/minmax(0,1fr)}#stationery h2{padding:16px var(--pad) 14px;margin:0}.desk .shot{grid-area:auto;min-height:200px}.pieces{align-self:auto;padding:16px var(--pad) 14px}.who{min-height:54px;font-size:1.42rem}.more{margin-bottom:6px}}
-@media(max-height:480px) and (min-width:541px){.pieces h3{display:none}.who{min-height:48px}.more{margin-bottom:0}}
+@media(max-width:360px),(max-width:1100px) and (orientation:landscape){.pieces .who{font-size:1.25rem}.pieces .get{min-width:0;padding:0 10px}}
+@media(max-width:340px){.pieces .who{font-size:1.1rem}}
+@media(max-height:480px) and (min-width:541px){.who{min-height:48px}.more{margin-bottom:0}}
 </style>
 <section id="stationery" class="desk under">
   <h2>Stationery</h2>
   <div class="shot" id="shot"><img width="1760" height="1210" src="assets/img/card-anyakora.webp" alt="Anyakora Araka’s business card, front and back, on a dark desk"></div>
   <div class="pieces" id="pieces">
-    <h3>Business cards</h3>
+    <div class="sets" role="tablist" aria-label="Stationery type"><button role="tab" id="set-cards" aria-controls="p-cards" aria-selected="true">Business cards</button><button role="tab" id="set-letters" aria-controls="p-letters" aria-selected="false" tabindex="-1">Letterheads</button></div>
+    <div class="panels">
+    <div class="set" id="p-cards" role="tabpanel" aria-labelledby="set-cards">
     <ul><li data-piece="anyakora" class="on"><button class="who" aria-pressed="true">Anyakora Araka</button><button class="btn get" data-dl="card-anyakora" data-busy="Wait…" aria-label="Download Anyakora Araka’s card, PDF"><svg viewBox="0 0 12 14" aria-hidden="true"><path d="M6 1v9M2 6.500l4 4 4-4M1 13h10"/></svg>PDF</button></li><li data-piece="bidemi"><button class="who" aria-pressed="false">Bidemi Ojo</button><button class="btn get" data-dl="card-bidemi" data-busy="Wait…" aria-label="Download Bidemi Ojo’s card, PDF"><svg viewBox="0 0 12 14" aria-hidden="true"><path d="M6 1v9M2 6.500l4 4 4-4M1 13h10"/></svg>PDF</button></li><li data-piece="mark"><button class="who" aria-pressed="false">Mark Asu-Obi</button><button class="btn get" data-dl="card-mark" data-busy="Wait…" aria-label="Download Mark Asu-Obi’s card, PDF"><svg viewBox="0 0 12 14" aria-hidden="true"><path d="M6 1v9M2 6.500l4 4 4-4M1 13h10"/></svg>PDF</button></li></ul>
-    <div class="more"><button id="allCards">Download all three</button><a href="https://drive.google.com/drive/folders/1qMiF-zL3Y9oQr7gBSOb6-pC58o3F9qan?usp=sharing" target="_blank" rel="noopener noreferrer">Open Photoshop file</a></div>
-    <h3>Office</h3>
-    <ul><li data-piece="letterhead"><button class="who" aria-pressed="false">Letterhead</button><button class="btn get" data-dl="lh-pdf" data-busy="Wait…" aria-label="Download letterhead, PDF"><svg viewBox="0 0 12 14" aria-hidden="true"><path d="M6 1v9M2 6.500l4 4 4-4M1 13h10"/></svg>PDF</button><button class="btn get alt" data-dl="lh-png" data-busy="Wait…" aria-label="Download letterhead, PNG"><svg viewBox="0 0 12 14" aria-hidden="true"><path d="M6 1v9M2 6.500l4 4 4-4M1 13h10"/></svg>PNG</button></li></ul>
+    <div class="more"><button id="allCards">Download all three</button></div>
+    </div>
+    <div class="set" id="p-letters" role="tabpanel" aria-labelledby="set-letters" hidden>
+    <ul><li data-piece="informal"><button class="who" aria-pressed="false">Informal</button><button class="btn get alt" data-dl="lh-informal" data-busy="Wait…" aria-label="Download informal letterhead, PDF"><svg viewBox="0 0 12 14" aria-hidden="true"><path d="M6 1v9M2 6.500l4 4 4-4M1 13h10"/></svg>PDF</button><button class="btn get" data-dl="lh-word" data-busy="Wait…" aria-label="Download informal letterhead, Word"><svg viewBox="0 0 12 14" aria-hidden="true"><path d="M6 1v9M2 6.500l4 4 4-4M1 13h10"/></svg>Word</button></li><li data-piece="continuation"><button class="who" aria-pressed="false">Continuation</button><button class="btn get alt" data-dl="lh-continuation" data-busy="Wait…" aria-label="Download continuation page, PDF"><svg viewBox="0 0 12 14" aria-hidden="true"><path d="M6 1v9M2 6.500l4 4 4-4M1 13h10"/></svg>PDF</button><button class="btn get" data-dl="lh-contword" data-busy="Wait…" aria-label="Download continuation page, Word"><svg viewBox="0 0 12 14" aria-hidden="true"><path d="M6 1v9M2 6.500l4 4 4-4M1 13h10"/></svg>Word</button></li><li data-piece="letterhead"><button class="who" aria-pressed="false">Plain</button><button class="btn get alt" data-dl="lh-png" data-busy="Wait…" aria-label="Download plain letterhead, PNG"><svg viewBox="0 0 12 14" aria-hidden="true"><path d="M6 1v9M2 6.500l4 4 4-4M1 13h10"/></svg>PNG</button><button class="btn get" data-dl="lh-pdf" data-busy="Wait…" aria-label="Download plain letterhead, PDF"><svg viewBox="0 0 12 14" aria-hidden="true"><path d="M6 1v9M2 6.500l4 4 4-4M1 13h10"/></svg>PDF</button></li></ul>
+    <div class="more"><button id="allLetters">Download all letterheads</button></div>
+    </div>
+    </div>
   </div>
 </section>
 </main>
@@ -266,7 +279,7 @@ footer h2{margin-bottom:0}footer .btn{margin-top:30px}
 .dial :focus-visible{outline-offset:-3px}
 .here{position:fixed;z-index:4;right:calc(clamp(14px,var(--pad) - 14px,40px) + 10px);top:50%;transform:translate(6px,-50%);color:#fff;mix-blend-mode:difference;font-size:.86rem;font-weight:600;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .2s,transform .2s}
 .dial:is(:hover,:focus-within)+.here{opacity:1;transform:translate(0,-50%)}
-@media(max-width:760px){.dial{--h:140px;pointer-events:none}}
+@media(max-width:900px){.dial{--h:140px;pointer-events:none}}
 /* phones held sideways, and very small phones */
 @media(max-height:480px) and (min-width:541px){.info p{display:none}.info{flex-direction:row;align-items:center;padding-bottom:14px}.info .btn{flex:none;padding:0 18px;min-height:44px}.layer{padding-bottom:72px}.layer img{height:42cqh}.sheets{height:46px}}
 @media(max-width:374px){h1 svg{height:20px}.sw button{font-size:.76rem;gap:4px}.sw button span{white-space:nowrap}header .btn{padding:0 11px;font-size:.84rem}.items .btn{padding:0 9px;font-size:.78rem}.items figcaption{padding-inline:16px}.info p,.head .text{font-size:.9rem}}
@@ -289,9 +302,12 @@ const MARKS={primary:{dir:'primary-logo',base:'AMB_Logo_Primary',zip:'Primary Lo
 const ON={navy:{bg:'#0D1428',V:'White',say:'White'},white:{bg:'#F9FAFB',V:'Color',say:'Navy',dark:1},silver:{bg:'#E6EAF0',V:'Black',say:'Black',dark:1},brown:{bg:'#A65437',V:'White',say:'White'}};
 const TYPE={svg:'image/svg+xml',png:'image/png',pdf:'application/pdf'};
 const file=(dir,f,zip)=>({f,u:`files/${dir}/${f}`,z:`${zip}/${f}`,m:TYPE[f.split('.').pop()]});
-const logo=(m,v,x)=>file(MARKS[m].dir,`${MARKS[m].base}_${ON[v].V}.${x}`,MARKS[m].zip);
-const DOCS={'card-anyakora':file('business-card','AMB_Business_Card_Anyakora_Araka.pdf','Business Cards'),'card-bidemi':file('business-card','AMB_Business_Card_Bidemi_Ojo.pdf','Business Cards'),'card-mark':file('business-card','AMB_Business_Card_Mark_Asu-Obi.pdf','Business Cards'),'lh-pdf':file('letterhead','AMB_Letterhead.pdf','Letterhead'),'lh-png':file('letterhead','AMB_Letterhead.png','Letterhead')};
-const ALL=[...Object.keys(MARKS).flatMap(m=>['navy','white','silver'].flatMap(v=>['svg','png'].map(x=>logo(m,v,x)))),...Object.values(DOCS)];
+const up=t=>t[0].toUpperCase()+t.slice(1);
+/* SVG: no background. PNG: a 4000px square on the background shown. Transparent PNGs are only in the full zip. */
+const logo=(m,v,x)=>file(MARKS[m].dir,x==='png'?`AMB_${up(m)}_${up(v)}.png`:`${MARKS[m].base}_${ON[v].V}.${x}`,MARKS[m].zip);
+const clear=(m,v)=>file('transparent',`${MARKS[m].base}_${ON[v].V}_Transparent.png`,'Transparent');
+const DOCS={'card-anyakora':file('business-card','AMB_Business_Card_Anyakora_Araka.pdf','Business Cards'),'card-bidemi':file('business-card','AMB_Business_Card_Bidemi_Ojo.pdf','Business Cards'),'card-mark':file('business-card','AMB_Business_Card_Mark_Asu-Obi.pdf','Business Cards'),'lh-word':file('letterhead','AMB_Informal_Letterhead.docx','Letterheads'),'lh-informal':file('letterhead','AMB_Informal_Letterhead.pdf','Letterheads'),'lh-contword':file('letterhead','AMB_Continuation_Page.docx','Letterheads'),'lh-continuation':file('letterhead','AMB_Continuation_Page.pdf','Letterheads'),'lh-pdf':file('letterhead','AMB_Letterhead.pdf','Letterheads'),'lh-png':file('letterhead','AMB_Letterhead.png','Letterheads')};
+const ALL=[...Object.keys(MARKS).flatMap(m=>[...['navy','white','silver'].flatMap(v=>[logo(m,v,'svg'),clear(m,v)]),...Object.keys(ON).map(v=>logo(m,v,'png'))]),...Object.values(DOCS)];
 
 /* ---- saving ---- */
 let tt;const toast=m=>{const t=$('#toast');t.textContent=m;t.classList.add('show');clearTimeout(tt);tt=setTimeout(()=>t.classList.remove('show'),2600)};
@@ -355,7 +371,7 @@ if(root.classList.contains('load')){still();
   Promise.all([built,Promise.race([ready,nap(3500)])]).then(async()=>{intro.classList.add('leave');await nap(1400);root.classList.remove('load');still()})}}
 
 /* ---- phone menu ---- */
-const menu=$('#menu'),small=matchMedia('(max-width:760px)');
+const menu=$('#menu'),small=matchMedia('(max-width:900px)');
 const setMenu=(on,back)=>{bar.classList.toggle('open',on);menu.setAttribute('aria-expanded',on);menu.setAttribute('aria-label',on?'Close menu':'Open menu');
   document.documentElement.style.overflow=on?'hidden':'';[$('main'),$('footer'),$('#dial')].forEach(x=>x.inert=on);still();
   if(on)$('#links a').focus({preventScroll:true});else if(back)menu.focus()};
@@ -375,16 +391,20 @@ const pack=(files,name)=>async()=>{if(!window.JSZip){toast('Couldn’t prepare t
 $$('[data-all]').forEach(b=>b.addEventListener('click',()=>run(b,pack(ALL,'AMB_Legal_Brand_Assets.zip'))));
 
 /* ---- stationery: picking a piece changes the picture. To add one, add a row in #pieces, its picture here and its file to DOCS. ---- */
-{const PICS={anyakora:['card-anyakora','Anyakora Araka’s business card, front and back, on a dark desk'],bidemi:['card-bidemi','Bidemi Ojo’s business card, front and back, on a dark desk'],mark:['card-mark','Mark Asu-Obi’s business card, front and back, on a dark desk'],letterhead:['letterhead-mockup','Two sheets of the AMB Legal letterhead on silver']};
-const shot=$('#shot'),rows=$$('#pieces li'),src=k=>`assets/img/${PICS[k][0]}.webp`;let cur='anyakora',n=0,wait;
+{const PICS={anyakora:['card-anyakora','Anyakora Araka’s business card, front and back, on a dark desk'],bidemi:['card-bidemi','Bidemi Ojo’s business card, front and back, on a dark desk'],mark:['card-mark','Mark Asu-Obi’s business card, front and back, on a dark desk'],informal:['letterhead-informal','The informal letterhead with a sample letter, lying over its continuation page'],continuation:['letterhead-continuation','The continuation page, lying over the informal letterhead'],letterhead:['letterhead-mockup','Two sheets of the plain AMB Legal letterhead on silver']};
+const shot=$('#shot'),rows=$$('#pieces li'),src=k=>`assets/img/${PICS[k][0]}.webp`;let cur='anyakora',n=0,wait;const last={};
 const show=async k=>{if(k===cur)return;cur=k;const id=++n;
-  rows.forEach(r=>{const on=r.dataset.piece===k;r.classList.toggle('on',on);$('.who',r).setAttribute('aria-pressed',on)});
+  rows.forEach(r=>{const on=r.dataset.piece===k;if(on)last[r.closest('.set').id]=k;r.classList.toggle('on',on);$('.who',r).setAttribute('aria-pressed',on)});
   const i=new Image();i.src=src(k);i.alt=PICS[k][1];await i.decode().catch(()=>{});if(id!==n)return;
   const olds=$$('img',shot);olds.slice(0,-1).forEach(x=>x.remove());i.className='new';shot.append(i);
   const done=()=>{if(i.isConnected)while(shot.firstElementChild!==i)shot.firstElementChild.remove()};
   if(calm.matches)done();else i.addEventListener('animationend',done,{once:true})};
 rows.forEach(r=>{const k=r.dataset.piece;r.addEventListener('click',()=>{clearTimeout(wait);show(k)});r.addEventListener('focusin',()=>show(k));
   r.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse'){clearTimeout(wait);wait=setTimeout(()=>show(k),140)}});r.addEventListener('pointerleave',()=>clearTimeout(wait))});
+const tabs=$$('.sets [role=tab]');
+const open=t=>{tabs.forEach(x=>{const on=x===t;x.setAttribute('aria-selected',on);x.tabIndex=on?0:-1;$('#'+x.getAttribute('aria-controls')).hidden=!on});const id=t.getAttribute('aria-controls');clearTimeout(wait);show(last[id]||$('#'+id+' li').dataset.piece)};
+tabs.forEach((t,i)=>{t.addEventListener('click',()=>open(t));t.addEventListener('keydown',e=>{const d={ArrowRight:1,ArrowLeft:-1}[e.key];if(d){e.preventDefault();const x=tabs[(i+d+tabs.length)%tabs.length];x.focus();open(x)}})});
+$('#allLetters').addEventListener('click',e=>run(e.currentTarget,pack(Object.keys(DOCS).filter(d=>d.startsWith('lh-')).map(d=>DOCS[d]),'AMB_Letterheads.zip')));
 $('#allCards').addEventListener('click',e=>run(e.currentTarget,pack(Object.keys(DOCS).filter(d=>d.startsWith('card-')).map(d=>DOCS[d]),'AMB_Business_Cards.zip')));
 addEventListener('load',()=>setTimeout(()=>Object.keys(PICS).forEach(k=>{new Image().src=src(k)}),2500))}
 
